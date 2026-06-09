@@ -18643,16 +18643,22 @@
 		(uuid "00f6825b-c03c-4777-b4d0-11b55fd0ed07")
 	)
 	(junction
-		(at 74.295 118.11)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "01f6b085-28a9-425c-a8c0-f9a6b0a4beb3")
-	)
-	(junction
 		(at 373.38 214.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "03f33960-b238-4137-a004-97a0abe5414e")
+	)
+	(junction
+		(at 90.17 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0a4f9b0e-3425-4be8-9c90-d804e27ab8a0")
+	)
+	(junction
+		(at 91.44 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0c414b38-15ec-47ac-8188-215bbd7a745e")
 	)
 	(junction
 		(at 152.4 308.61)
@@ -18673,12 +18679,6 @@
 		(uuid "145b09b8-0c1e-4362-bc2d-e872c386e877")
 	)
 	(junction
-		(at 171.45 153.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "163f637b-3fc7-4428-8eff-c2c17e1a5d07")
-	)
-	(junction
 		(at 93.98 153.67)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -18691,16 +18691,22 @@
 		(uuid "1f02c871-0926-4f7b-a3a9-4fb31e53e341")
 	)
 	(junction
-		(at 151.13 123.19)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1f9b7d4a-d5e5-4af7-aee1-4d949ba064e6")
-	)
-	(junction
 		(at 217.17 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "22b4efcf-b440-4326-aa36-c28074c2feb2")
+	)
+	(junction
+		(at 198.12 231.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "24e9579f-7fd4-4853-b4bf-e47bbf0fe40d")
+	)
+	(junction
+		(at 152.4 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "28a870ca-dded-42cb-841b-471e94839e67")
 	)
 	(junction
 		(at 213.36 49.53)
@@ -18709,7 +18715,7 @@
 		(uuid "29a9d887-cd2c-4415-a9d5-5ec698ffdf5c")
 	)
 	(junction
-		(at 198.12 240.03)
+		(at 198.12 238.76)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2d2e7d76-ba66-4902-a201-e8a0f505285e")
@@ -18719,12 +18725,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "364feb39-d69c-4e85-8996-e2617cb4ae40")
-	)
-	(junction
-		(at 92.71 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "36693e2b-aea3-4642-b9e4-39a6bef8441a")
 	)
 	(junction
 		(at 189.23 213.36)
@@ -18737,12 +18737,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "36a0d928-a5d6-49d2-a335-4647d35c1a08")
-	)
-	(junction
-		(at 184.15 153.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3b7204c6-ae2c-4161-ac51-bbbbc8fdee04")
 	)
 	(junction
 		(at 373.38 247.65)
@@ -18763,7 +18757,7 @@
 		(uuid "3e0c5c8a-f935-4fdf-83af-d4a603970711")
 	)
 	(junction
-		(at 236.22 151.13)
+		(at 236.22 148.59)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3e135274-c2a2-424a-a222-8be9b798cea7")
@@ -18791,12 +18785,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "44185bc6-b28c-4e77-a966-fc4d7891cb1b")
-	)
-	(junction
-		(at 69.215 118.11)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4a36b90c-05cf-4676-80d9-b2a11064ad1b")
 	)
 	(junction
 		(at 176.53 308.61)
@@ -18829,22 +18817,22 @@
 		(uuid "50d29d69-107d-4ebc-acfc-2ea2f3436b0d")
 	)
 	(junction
-		(at 179.07 228.6)
+		(at 171.45 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "521a73ab-cfb9-4ca9-ab31-42f784d0518c")
+		(uuid "55d8e368-59b1-44e4-9dc2-7ddd537caa10")
 	)
 	(junction
-		(at 92.71 58.42)
+		(at 162.56 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "576e03be-f9e1-48b9-910f-17e7bc7aac20")
+		(uuid "5ef4a96b-ba2d-45fd-80e6-d962dcce47f8")
 	)
 	(junction
-		(at 461.01 305.435)
+		(at 176.53 228.6)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "6a1935cb-2729-4bdc-9ee2-f6a9bbb4e343")
+		(uuid "62c24c5e-22c7-4477-a400-1abb5f2e862a")
 	)
 	(junction
 		(at 95.25 43.18)
@@ -18853,7 +18841,7 @@
 		(uuid "6b380fe8-07fe-40ca-acda-dcfc40699d27")
 	)
 	(junction
-		(at 152.4 60.96)
+		(at 152.4 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6ca35ffa-bdca-40a0-aee5-487085a9a820")
@@ -18865,16 +18853,16 @@
 		(uuid "712b9662-04b2-44b4-be10-62c3deaf0f84")
 	)
 	(junction
-		(at 165.1 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "73bebe6f-bb12-4a29-bd8c-4fec1c5dd169")
-	)
-	(junction
 		(at 100.33 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "73c8e1fb-5440-4c05-821c-676ca54ba1b3")
+	)
+	(junction
+		(at 184.15 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "75bf4e61-4f43-4631-949a-722859234e47")
 	)
 	(junction
 		(at 163.83 320.04)
@@ -18887,12 +18875,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "77d2f394-b8be-41ea-a562-899811ccc8c7")
-	)
-	(junction
-		(at 152.4 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "77fab294-e21a-446e-a6ec-101c1b12fd9a")
 	)
 	(junction
 		(at 96.52 213.36)
@@ -18913,16 +18895,22 @@
 		(uuid "7d69df1f-8dcf-4baa-a09e-1be372c18b04")
 	)
 	(junction
+		(at 154.94 203.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7e7de308-f42f-4d16-966d-d4a5d760c778")
+	)
+	(junction
+		(at 99.06 283.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "84c39afe-4155-4d7a-9a0a-368873f5a286")
+	)
+	(junction
 		(at 374.65 219.71)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "85834008-0072-41e6-b3fc-62bedc80e0ea")
-	)
-	(junction
-		(at 162.56 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "871d6f85-3efa-4178-80a7-f954731fc926")
 	)
 	(junction
 		(at 373.38 222.25)
@@ -18949,6 +18937,12 @@
 		(uuid "9437b119-9bc2-4eb9-8fdf-44cc45bcec08")
 	)
 	(junction
+		(at 462.28 306.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "95efc40a-628e-4317-8eaf-7cb37a425256")
+	)
+	(junction
 		(at 133.35 262.89)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -18967,16 +18961,34 @@
 		(uuid "98e9b767-8be4-42f8-9ff7-f0865a6b0b67")
 	)
 	(junction
+		(at 151.13 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "99f59c17-68b5-4caa-86f7-d279c1ceec30")
+	)
+	(junction
 		(at 279.4 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9d73c39b-2add-4b00-93de-c4ad6ba2506d")
 	)
 	(junction
+		(at 212.09 176.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9ea7f72c-d927-4def-a562-f3198de650dd")
+	)
+	(junction
 		(at 68.58 320.04)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a1842723-b6a7-47e9-9e2b-c7e23afcb567")
+	)
+	(junction
+		(at 111.76 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a20f2c0b-a1a3-4a01-94c1-fc5f4527d339")
 	)
 	(junction
 		(at 160.02 241.3)
@@ -18997,6 +19009,12 @@
 		(uuid "a73c9c04-34db-482d-8579-f06537baffd7")
 	)
 	(junction
+		(at 265.43 248.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aab91ae3-54b5-4f92-a606-784df2e0a46f")
+	)
+	(junction
 		(at 391.16 247.65)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -19007,6 +19025,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b03534cc-049f-4ed3-9f50-f81e57e7cdda")
+	)
+	(junction
+		(at 90.17 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b126dd9a-bcd8-43d4-8a3e-41fa3d99023c")
 	)
 	(junction
 		(at 149.86 223.52)
@@ -19063,6 +19087,18 @@
 		(uuid "c1147735-e33a-4140-84d9-5a3094117670")
 	)
 	(junction
+		(at 143.51 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c1e8ee46-6f72-4102-bbb5-c14644edd85d")
+	)
+	(junction
+		(at 154.94 195.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c7141f09-c2b6-46c0-8a76-22a396244702")
+	)
+	(junction
 		(at 194.31 228.6)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -19073,6 +19109,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cd457a06-3d95-40d3-b923-62fe6197c549")
+	)
+	(junction
+		(at 73.66 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cd82e218-e857-4add-ae51-4600107f4ab2")
 	)
 	(junction
 		(at 111.76 116.84)
@@ -19099,12 +19141,6 @@
 		(uuid "d58f0611-df90-498e-8770-8b9a6c1064bd")
 	)
 	(junction
-		(at 198.12 232.41)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d5b9c0bd-cdfe-4f62-92d7-b89f6ed6c7e0")
-	)
-	(junction
 		(at 93.98 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -19115,12 +19151,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d95c4dfb-6658-4341-8753-1c4d781c4d79")
-	)
-	(junction
-		(at 260.35 248.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "da7ecfb3-a577-477d-bb7b-cbe8cf049c56")
 	)
 	(junction
 		(at 152.4 180.34)
@@ -19135,10 +19165,10 @@
 		(uuid "dbc863be-1f23-4a1c-9c4f-e8cf01e5e395")
 	)
 	(junction
-		(at 158.75 203.2)
+		(at 162.56 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "deb9e192-0c5a-4557-aebe-af959f292345")
+		(uuid "dc7ae8f0-4699-4827-a8e3-7dc11d7ff494")
 	)
 	(junction
 		(at 92.71 308.61)
@@ -19147,10 +19177,10 @@
 		(uuid "debc3b75-e47c-40a4-9284-0ed59b1acfbb")
 	)
 	(junction
-		(at 143.51 123.19)
+		(at 68.58 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e0c8fe74-db44-4319-9996-0eb097903197")
+		(uuid "df2392a8-1176-4dfa-901e-79104b36b06c")
 	)
 	(junction
 		(at 95.25 218.44)
@@ -19267,7 +19297,7 @@
 		(uuid "2764bd3a-be92-4b7a-8be2-997d66bc01c3")
 	)
 	(no_connect
-		(at 436.88 310.515)
+		(at 436.88 311.15)
 		(uuid "2aeb3264-271f-4619-935b-7d3062c40e83")
 	)
 	(no_connect
@@ -19287,7 +19317,7 @@
 		(uuid "30a1b9b2-c939-4d39-bde7-1c7a9d93b86f")
 	)
 	(no_connect
-		(at 436.88 313.055)
+		(at 436.88 313.69)
 		(uuid "35cc3f44-183b-44e3-8f3c-8113a6579b49")
 	)
 	(no_connect
@@ -19319,7 +19349,7 @@
 		(uuid "417eaed1-3100-4791-87bc-27606131668e")
 	)
 	(no_connect
-		(at 438.15 374.015)
+		(at 438.15 374.65)
 		(uuid "48e8a294-db3e-4dd3-a5ea-7089e4e00cc2")
 	)
 	(no_connect
@@ -19391,7 +19421,7 @@
 		(uuid "a706308d-9e75-464f-96d3-973d6eb3fe82")
 	)
 	(no_connect
-		(at 185.42 351.79)
+		(at 184.15 351.79)
 		(uuid "aa6b99e9-1a62-47d7-bf2a-293685ce38ea")
 	)
 	(no_connect
@@ -19423,11 +19453,11 @@
 		(uuid "bece5858-cbb2-46f0-93bd-cd094cc6fab8")
 	)
 	(no_connect
-		(at 438.15 342.265)
+		(at 438.15 341.63)
 		(uuid "c2942d65-82f1-4ded-a363-3669fa73969e")
 	)
 	(no_connect
-		(at 438.15 347.345)
+		(at 438.15 346.71)
 		(uuid "c2d9a248-de01-44c8-986a-f95fbb0a017f")
 	)
 	(no_connect
@@ -19439,10 +19469,6 @@
 		(uuid "cb99aec4-b58d-41ea-a3fc-b9483eb48ca9")
 	)
 	(no_connect
-		(at 185.42 354.33)
-		(uuid "d3cbb6b5-5a91-471a-8210-2e913c08948a")
-	)
-	(no_connect
 		(at 389.89 191.77)
 		(uuid "d4e0878d-3fee-4c80-9638-8c6720677d83")
 	)
@@ -19451,7 +19477,7 @@
 		(uuid "d5639d7d-580d-4690-825d-1635d72d0a36")
 	)
 	(no_connect
-		(at 438.15 371.475)
+		(at 438.15 372.11)
 		(uuid "db62f030-06dc-4d0c-9138-ca93c31024ac")
 	)
 	(no_connect
@@ -19467,7 +19493,7 @@
 		(uuid "e2b2f2d3-5e2d-4cb6-9a80-6cfdc2250e41")
 	)
 	(no_connect
-		(at 438.15 344.805)
+		(at 438.15 344.17)
 		(uuid "e5812c0a-8955-4dc3-a018-79d875f8f9bb")
 	)
 	(no_connect
@@ -19475,7 +19501,7 @@
 		(uuid "e6b9918f-920f-4363-8563-ae112e6e3634")
 	)
 	(no_connect
-		(at 438.15 376.555)
+		(at 438.15 377.19)
 		(uuid "e7f852bc-c143-42fc-a1a3-c02430438527")
 	)
 	(no_connect
@@ -19491,8 +19517,18 @@
 		(uuid "f8eb4ca7-4f1c-488f-af71-521eed80da13")
 	)
 	(no_connect
-		(at 436.88 315.595)
+		(at 436.88 316.23)
 		(uuid "fc8b3db8-d2e4-4006-94ea-d7199275adbf")
+	)
+	(wire
+		(pts
+			(xy 154.94 203.2) (xy 165.1 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "007c36d9-4b7f-4625-9a33-e881a9a1bac2")
 	)
 	(wire
 		(pts
@@ -19536,7 +19572,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 60.96) (xy 90.17 60.96)
+			(xy 90.17 60.96) (xy 101.6 60.96)
 		)
 		(stroke
 			(width 0)
@@ -19554,16 +19590,6 @@
 		)
 		(uuid "0335dca1-801d-40db-ba25-db27b64400b3")
 	)
-	(wire
-		(pts
-			(xy 116.84 59.69) (xy 116.84 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "04c11321-3ff3-491e-a553-d614f1985dde")
-	)
 	(polyline
 		(pts
 			(xy 59.69 107.95) (xy 124.46 107.95)
@@ -19576,13 +19602,13 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 77.47) (xy 101.6 74.93)
+			(xy 154.94 195.58) (xy 161.29 195.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "05fba84b-253d-41aa-9b88-54848c3d9b20")
+		(uuid "05f334e6-193f-443b-b4d9-651148260189")
 	)
 	(wire
 		(pts
@@ -19596,7 +19622,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 153.67) (xy 184.15 153.67)
+			(xy 171.45 152.4) (xy 184.15 152.4)
 		)
 		(stroke
 			(width 0)
@@ -19726,13 +19752,13 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 130.81) (xy 143.51 132.08)
+			(xy 143.51 359.41) (xy 151.13 359.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0e716ba8-ef86-4869-bc89-f02a98aff4a8")
+		(uuid "0f548663-d71b-4095-9580-85428b7ceeeb")
 	)
 	(wire
 		(pts
@@ -19766,7 +19792,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 85.09) (xy 111.76 85.09)
+			(xy 121.92 90.17) (xy 111.76 90.17)
 		)
 		(stroke
 			(width 0)
@@ -19796,7 +19822,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 60.96) (xy 162.56 60.96)
+			(xy 160.02 59.69) (xy 162.56 59.69)
 		)
 		(stroke
 			(width 0)
@@ -19863,16 +19889,6 @@
 			(type default)
 		)
 		(uuid "15eac5e8-177f-46d0-a0e2-7f77c514a294")
-	)
-	(wire
-		(pts
-			(xy 261.62 246.38) (xy 261.62 243.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "164deacd-26c6-4765-a93a-8a2b664fbfcc")
 	)
 	(wire
 		(pts
@@ -19956,13 +19972,13 @@
 	)
 	(wire
 		(pts
-			(xy 74.295 120.65) (xy 73.025 120.65)
+			(xy 143.51 354.33) (xy 151.13 354.33)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1b1ea2cb-04e0-497f-8aa4-b534d37be346")
+		(uuid "1b41bf16-2401-42f1-9cf6-367fc32ccdec")
 	)
 	(wire
 		(pts
@@ -19976,7 +19992,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.025 120.65) (xy 73.025 125.73)
+			(xy 73.66 120.65) (xy 73.66 123.19)
 		)
 		(stroke
 			(width 0)
@@ -20006,7 +20022,17 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 63.5) (xy 92.71 60.96)
+			(xy 176.53 228.6) (xy 179.07 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e0bb396-e288-421c-80bb-c50c74cf528c")
+	)
+	(wire
+		(pts
+			(xy 90.17 63.5) (xy 90.17 60.96)
 		)
 		(stroke
 			(width 0)
@@ -20036,7 +20062,7 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 246.38) (xy 261.62 246.38)
+			(xy 252.73 243.84) (xy 265.43 243.84)
 		)
 		(stroke
 			(width 0)
@@ -20046,7 +20072,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 60.96) (xy 154.94 60.96)
+			(xy 152.4 59.69) (xy 154.94 59.69)
 		)
 		(stroke
 			(width 0)
@@ -20096,13 +20122,23 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 203.2) (xy 171.45 203.2)
+			(xy 172.72 203.2) (xy 173.99 203.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "23e6f4dd-9ca8-4555-8b47-46bef680613b")
+	)
+	(wire
+		(pts
+			(xy 68.58 118.11) (xy 73.66 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23fbf05b-1a5a-4d97-bcba-39a135b3fef8")
 	)
 	(wire
 		(pts
@@ -20116,7 +20152,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 55.88) (xy 152.4 55.88)
+			(xy 147.32 57.15) (xy 152.4 57.15)
 		)
 		(stroke
 			(width 0)
@@ -20136,7 +20172,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 123.19) (xy 151.13 123.19)
+			(xy 143.51 124.46) (xy 151.13 124.46)
 		)
 		(stroke
 			(width 0)
@@ -20153,16 +20189,6 @@
 			(type default)
 		)
 		(uuid "2731ebf3-73f3-42fe-b98f-2a9ef0b71c0a")
-	)
-	(wire
-		(pts
-			(xy 91.44 85.09) (xy 91.44 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "27711c65-3f2a-4864-90b2-3be6d4ee1bc0")
 	)
 	(wire
 		(pts
@@ -20276,7 +20302,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 55.88) (xy 165.1 63.5)
+			(xy 162.56 57.15) (xy 162.56 59.69)
 		)
 		(stroke
 			(width 0)
@@ -20306,7 +20332,7 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 251.46) (xy 260.35 248.92)
+			(xy 265.43 251.46) (xy 265.43 248.92)
 		)
 		(stroke
 			(width 0)
@@ -20336,7 +20362,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 85.09) (xy 91.44 85.09)
+			(xy 80.01 90.17) (xy 91.44 90.17)
 		)
 		(stroke
 			(width 0)
@@ -20446,6 +20472,16 @@
 	)
 	(wire
 		(pts
+			(xy 457.2 306.07) (xy 462.28 306.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36550d6b-0e06-43ac-8d5c-c9e6c0607410")
+	)
+	(wire
+		(pts
 			(xy 321.31 266.7) (xy 328.93 266.7)
 		)
 		(stroke
@@ -20453,16 +20489,6 @@
 			(type default)
 		)
 		(uuid "3685f6d4-2128-4354-923b-745e0f0de465")
-	)
-	(wire
-		(pts
-			(xy 90.17 63.5) (xy 92.71 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3689e1e3-0d8c-4e33-9eaa-33341313e0fc")
 	)
 	(wire
 		(pts
@@ -20486,7 +20512,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 58.42) (xy 90.17 58.42)
+			(xy 90.17 58.42) (xy 101.6 58.42)
 		)
 		(stroke
 			(width 0)
@@ -20496,7 +20522,7 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 152.4) (xy 184.15 153.67)
+			(xy 184.15 151.13) (xy 184.15 152.4)
 		)
 		(stroke
 			(width 0)
@@ -20513,16 +20539,6 @@
 			(type default)
 		)
 		(uuid "38e5d25b-2e37-4658-9bff-7db22d24b192")
-	)
-	(wire
-		(pts
-			(xy 165.1 63.5) (xy 165.1 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "392a854e-190a-4d10-9963-c74960db2298")
 	)
 	(wire
 		(pts
@@ -20556,7 +20572,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 240.03) (xy 204.47 224.79)
+			(xy 204.47 238.76) (xy 204.47 224.79)
 		)
 		(stroke
 			(width 0)
@@ -20576,7 +20592,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 123.19) (xy 154.94 133.35)
+			(xy 154.94 124.46) (xy 154.94 133.35)
 		)
 		(stroke
 			(width 0)
@@ -20634,6 +20650,16 @@
 		)
 		(uuid "3d8e7f07-9d17-410c-b896-e9d931588618")
 	)
+	(wire
+		(pts
+			(xy 212.09 176.53) (xy 219.71 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e372c91-346b-42ac-a111-ddad2c6bc18e")
+	)
 	(polyline
 		(pts
 			(xy 59.69 133.35) (xy 124.46 133.35)
@@ -20683,16 +20709,6 @@
 			(type default)
 		)
 		(uuid "3f0943a2-691e-41ae-b22f-f2227f77549f")
-	)
-	(wire
-		(pts
-			(xy 143.51 342.265) (xy 140.335 342.265)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3f348da0-7bef-4ba0-a134-0594b87b759e")
 	)
 	(wire
 		(pts
@@ -20746,7 +20762,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.335 339.09) (xy 150.495 339.09)
+			(xy 133.35 339.09) (xy 149.86 339.09)
 		)
 		(stroke
 			(width 0)
@@ -20786,7 +20802,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 228.6) (xy 194.31 232.41)
+			(xy 194.31 228.6) (xy 194.31 231.14)
 		)
 		(stroke
 			(width 0)
@@ -20796,7 +20812,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 121.92) (xy 107.95 111.76)
+			(xy 106.68 121.92) (xy 106.68 111.76)
 		)
 		(stroke
 			(width 0)
@@ -20836,16 +20852,6 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 55.88) (xy 163.83 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "48d5b2e8-5bc9-4463-a9d3-8efe0b7729fd")
-	)
-	(wire
-		(pts
 			(xy 237.49 93.98) (xy 254 93.98)
 		)
 		(stroke
@@ -20876,7 +20882,7 @@
 	)
 	(wire
 		(pts
-			(xy 458.47 366.395) (xy 467.36 366.395)
+			(xy 458.47 367.03) (xy 467.36 367.03)
 		)
 		(stroke
 			(width 0)
@@ -20916,16 +20922,6 @@
 	)
 	(wire
 		(pts
-			(xy 461.01 305.435) (xy 466.09 305.435)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d9d27f5-b3b5-49a8-95d3-1feae8cd594b")
-	)
-	(wire
-		(pts
 			(xy 288.29 154.94) (xy 297.18 154.94)
 		)
 		(stroke
@@ -20956,7 +20952,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 111.76) (xy 74.295 111.76)
+			(xy 106.68 111.76) (xy 73.66 111.76)
 		)
 		(stroke
 			(width 0)
@@ -20973,6 +20969,26 @@
 			(type default)
 		)
 		(uuid "500a88d1-e3ef-473f-84a2-2eb31d371b8b")
+	)
+	(wire
+		(pts
+			(xy 462.28 306.07) (xy 468.63 306.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "504141ae-dc3c-4b10-9b61-cf4fefe77cd7")
+	)
+	(wire
+		(pts
+			(xy 152.4 57.15) (xy 152.4 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5079d44b-a71f-4bab-b440-1f606c2963e2")
 	)
 	(wire
 		(pts
@@ -21006,13 +21022,13 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 85.09) (xy 111.76 90.17)
+			(xy 143.51 364.49) (xy 151.13 364.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "53042e59-d01a-423c-aedf-e55cd5c37179")
+		(uuid "52ef66c8-69fb-4488-a50e-d575deff3866")
 	)
 	(wire
 		(pts
@@ -21186,17 +21202,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 58.42) (xy 92.71 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5af28254-7ea4-4743-9387-96db83855493")
-	)
-	(wire
-		(pts
-			(xy 106.045 121.92) (xy 107.95 121.92)
+			(xy 105.41 121.92) (xy 106.68 121.92)
 		)
 		(stroke
 			(width 0)
@@ -21306,16 +21312,6 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 60.96) (xy 162.56 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5d3131ca-ca5e-425b-9f01-f906ec89762e")
-	)
-	(wire
-		(pts
 			(xy 176.53 308.61) (xy 170.18 308.61)
 		)
 		(stroke
@@ -21374,16 +21370,6 @@
 		)
 		(uuid "6174cb5a-82d1-49a6-b1f6-3941ce547c12")
 	)
-	(wire
-		(pts
-			(xy 247.65 140.97) (xy 247.65 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "63634d3b-9a94-413d-8879-ad8ffe34b063")
-	)
 	(polyline
 		(pts
 			(xy 59.69 166.37) (xy 237.49 166.37)
@@ -21393,16 +21379,6 @@
 			(type default)
 		)
 		(uuid "639673fe-f2c7-43b7-83b1-7c4fe1e1667e")
-	)
-	(wire
-		(pts
-			(xy 461.01 300.99) (xy 461.01 305.435)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "63c2c3e6-7b1a-43b1-8996-cd3b6b9bb25f")
 	)
 	(wire
 		(pts
@@ -21536,16 +21512,6 @@
 	)
 	(wire
 		(pts
-			(xy 427.355 305.435) (xy 429.26 305.435)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6cdee13d-0a04-4a3e-80ca-36c34e6317f8")
-	)
-	(wire
-		(pts
 			(xy 373.38 247.65) (xy 374.65 247.65)
 		)
 		(stroke
@@ -21586,16 +21552,6 @@
 	)
 	(wire
 		(pts
-			(xy 69.215 118.11) (xy 74.295 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6fb3f67a-04a5-49d2-ac44-d9fa8d9b65da")
-	)
-	(wire
-		(pts
 			(xy 273.05 312.42) (xy 275.59 312.42)
 		)
 		(stroke
@@ -21623,6 +21579,16 @@
 			(type default)
 		)
 		(uuid "70bed8e7-5b40-4e47-9078-c0f2d24a1087")
+	)
+	(wire
+		(pts
+			(xy 133.35 342.9) (xy 149.86 342.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7122bc5e-79c2-4721-a2be-9d342bb5c97e")
 	)
 	(wire
 		(pts
@@ -21696,13 +21662,13 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 203.2) (xy 162.56 203.2)
+			(xy 429.26 306.07) (xy 429.26 308.61)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "74d2f6ec-3a3d-430a-8c0c-d5b1727e62e4")
+		(uuid "745096cc-b8fb-43d4-a5e4-fe81b2821226")
 	)
 	(polyline
 		(pts
@@ -21796,6 +21762,16 @@
 	)
 	(wire
 		(pts
+			(xy 430.53 339.09) (xy 430.53 336.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "782a888f-c523-45f8-af00-93e0f45c519b")
+	)
+	(wire
+		(pts
 			(xy 325.12 195.58) (xy 328.93 195.58)
 		)
 		(stroke
@@ -21836,13 +21812,23 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 71.12) (xy 162.56 71.12)
+			(xy 160.02 69.85) (xy 162.56 69.85)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "79195481-e4c3-4df6-8814-3aa080fa2988")
+	)
+	(wire
+		(pts
+			(xy 171.45 149.86) (xy 171.45 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a0c7382-e31b-429b-8b76-a9bc8f9dc201")
 	)
 	(wire
 		(pts
@@ -21876,23 +21862,13 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 208.28) (xy 97.79 208.28)
+			(xy 77.47 208.28) (xy 97.79 208.28)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "7b28d310-c66a-4564-aba0-89849b389df0")
-	)
-	(wire
-		(pts
-			(xy 151.13 130.81) (xy 151.13 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7b53bc81-7ca9-43da-a574-6f2614ff67e9")
 	)
 	(wire
 		(pts
@@ -21976,16 +21952,6 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 151.13) (xy 236.22 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f64e9be-2880-47dc-b186-bdcc1d58b46b")
-	)
-	(wire
-		(pts
 			(xy 321.31 134.62) (xy 316.23 134.62)
 		)
 		(stroke
@@ -21996,16 +21962,6 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 243.84) (xy 265.43 243.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "80d159b8-2c26-415f-9240-fdb2242d18b3")
-	)
-	(wire
-		(pts
 			(xy 309.88 114.3) (xy 318.77 114.3)
 		)
 		(stroke
@@ -22013,16 +21969,6 @@
 			(type default)
 		)
 		(uuid "81dc3ad7-eece-4d07-b429-315df25458fc")
-	)
-	(wire
-		(pts
-			(xy 260.35 248.92) (xy 265.43 248.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8330bc76-9fdb-4b8c-82ef-4c362d8984b6")
 	)
 	(wire
 		(pts
@@ -22066,17 +22012,7 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 127) (xy 236.22 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "83c122e3-dcde-4cb1-8053-6dc4c0b2bfcf")
-	)
-	(wire
-		(pts
-			(xy 221.615 140.97) (xy 236.22 140.97)
+			(xy 226.06 140.97) (xy 236.22 140.97)
 		)
 		(stroke
 			(width 0)
@@ -22176,7 +22112,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 228.6) (xy 179.07 234.95)
+			(xy 176.53 228.6) (xy 176.53 237.49)
 		)
 		(stroke
 			(width 0)
@@ -22216,7 +22152,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 151.13) (xy 236.22 151.13)
+			(xy 246.38 148.59) (xy 236.22 148.59)
 		)
 		(stroke
 			(width 0)
@@ -22266,13 +22202,13 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 123.19) (xy 135.89 123.19)
+			(xy 91.44 85.09) (xy 91.44 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "92b2d322-cb7f-4555-a19a-2a5970e277d5")
+		(uuid "925d9742-0c07-43da-9107-fb0021d02b28")
 	)
 	(wire
 		(pts
@@ -22296,7 +22232,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 60.96) (xy 152.4 71.12)
+			(xy 152.4 59.69) (xy 152.4 69.85)
 		)
 		(stroke
 			(width 0)
@@ -22306,27 +22242,7 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 140.97) (xy 236.22 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "940253d7-380b-4b94-8a2f-67e7b1d18aeb")
-	)
-	(wire
-		(pts
-			(xy 260.35 251.46) (xy 265.43 251.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "94167fca-7d47-49c1-a11f-fb592402cf36")
-	)
-	(wire
-		(pts
-			(xy 252.095 248.92) (xy 260.35 248.92)
+			(xy 252.095 248.92) (xy 265.43 248.92)
 		)
 		(stroke
 			(width 0)
@@ -22343,6 +22259,16 @@
 			(type default)
 		)
 		(uuid "9694008d-4dde-4609-8325-0c9173d47f34")
+	)
+	(wire
+		(pts
+			(xy 261.62 195.58) (xy 262.89 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9697eb6d-5d6d-4efe-a6a3-501770d2dafb")
 	)
 	(wire
 		(pts
@@ -22406,16 +22332,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 97.79) (xy 101.6 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b923190-ed82-4b31-98d5-d1bf5a65927e")
-	)
-	(wire
-		(pts
 			(xy 204.47 220.98) (xy 204.47 214.63)
 		)
 		(stroke
@@ -22446,23 +22362,23 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 232.41) (xy 198.12 232.41)
+			(xy 132.08 124.46) (xy 135.89 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9de7549a-93e3-46b9-9592-4352226b3c09")
+	)
+	(wire
+		(pts
+			(xy 194.31 231.14) (xy 198.12 231.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "9e2ee97f-4c88-4393-bfc6-363f7735b830")
-	)
-	(wire
-		(pts
-			(xy 461.01 313.69) (xy 461.01 313.055)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e671981-b004-4871-88a4-f228cb942c3e")
 	)
 	(wire
 		(pts
@@ -22596,16 +22512,6 @@
 	)
 	(wire
 		(pts
-			(xy 430.53 367.665) (xy 430.53 366.395)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a7d6b18a-c934-4f03-8023-a599b96228c2")
-	)
-	(wire
-		(pts
 			(xy 374.65 250.19) (xy 374.65 252.73)
 		)
 		(stroke
@@ -22616,7 +22522,7 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 140.97) (xy 247.65 140.97)
+			(xy 236.22 140.97) (xy 246.38 140.97)
 		)
 		(stroke
 			(width 0)
@@ -22626,7 +22532,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 240.03) (xy 198.12 240.03)
+			(xy 204.47 238.76) (xy 198.12 238.76)
 		)
 		(stroke
 			(width 0)
@@ -22653,16 +22559,6 @@
 			(type default)
 		)
 		(uuid "a9ba0c88-fd5d-427b-90f9-3aa5e98f4268")
-	)
-	(wire
-		(pts
-			(xy 162.56 63.5) (xy 165.1 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a9c67a10-ddf5-4178-a9b0-828bffe8f4ab")
 	)
 	(wire
 		(pts
@@ -22816,6 +22712,16 @@
 	)
 	(wire
 		(pts
+			(xy 111.76 85.09) (xy 111.76 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4e5c92b-9bfe-42e4-a26d-7ff9d273ae1c")
+	)
+	(wire
+		(pts
 			(xy 196.85 207.01) (xy 196.85 213.36)
 		)
 		(stroke
@@ -22826,17 +22732,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 351.79) (xy 184.15 351.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b5866c30-3bb3-45e5-b702-b98842d2f66a")
-	)
-	(wire
-		(pts
-			(xy 74.295 111.76) (xy 74.295 118.11)
+			(xy 73.66 111.76) (xy 73.66 118.11)
 		)
 		(stroke
 			(width 0)
@@ -22856,7 +22752,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 55.88) (xy 156.21 55.88)
+			(xy 152.4 57.15) (xy 154.94 57.15)
 		)
 		(stroke
 			(width 0)
@@ -22866,7 +22762,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.045 116.84) (xy 111.76 116.84)
+			(xy 105.41 116.84) (xy 111.76 116.84)
 		)
 		(stroke
 			(width 0)
@@ -22876,7 +22772,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 71.12) (xy 154.94 71.12)
+			(xy 152.4 69.85) (xy 154.94 69.85)
 		)
 		(stroke
 			(width 0)
@@ -23006,7 +22902,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 55.88) (xy 92.71 58.42)
+			(xy 90.17 55.88) (xy 90.17 58.42)
 		)
 		(stroke
 			(width 0)
@@ -23126,16 +23022,6 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 52.07) (xy 152.4 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c46f8a3b-6289-4a89-9b55-355182acf486")
-	)
-	(wire
-		(pts
 			(xy 389.89 209.55) (xy 394.97 209.55)
 		)
 		(stroke
@@ -23143,16 +23029,6 @@
 			(type default)
 		)
 		(uuid "c492302a-478d-48b6-afcb-445ba8441e43")
-	)
-	(wire
-		(pts
-			(xy 66.04 118.11) (xy 69.215 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c4ac74f9-3232-4c4f-aad1-8188cb8b0974")
 	)
 	(wire
 		(pts
@@ -23166,7 +23042,7 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 153.67) (xy 187.96 153.67)
+			(xy 184.15 152.4) (xy 187.96 152.4)
 		)
 		(stroke
 			(width 0)
@@ -23203,6 +23079,16 @@
 			(type default)
 		)
 		(uuid "c77d843b-8860-4e5a-abc5-f26d1471daea")
+	)
+	(wire
+		(pts
+			(xy 430.53 369.57) (xy 430.53 367.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7c5e800-de44-4399-8e88-7513ae657ba6")
 	)
 	(wire
 		(pts
@@ -23266,7 +23152,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 203.2) (xy 158.75 203.2)
+			(xy 148.59 203.2) (xy 154.94 203.2)
 		)
 		(stroke
 			(width 0)
@@ -23326,16 +23212,6 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 60.96) (xy 92.71 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb381dda-0d9a-4e4c-9da7-2149d93e32f4")
-	)
-	(wire
-		(pts
 			(xy 100.33 143.51) (xy 100.33 144.78)
 		)
 		(stroke
@@ -23386,7 +23262,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 176.53) (xy 219.71 176.53)
+			(xy 207.01 176.53) (xy 212.09 176.53)
 		)
 		(stroke
 			(width 0)
@@ -23416,23 +23292,13 @@
 	)
 	(wire
 		(pts
-			(xy 458.47 337.185) (xy 467.36 337.185)
+			(xy 458.47 336.55) (xy 467.36 336.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "d099b302-1349-4cca-85f7-3090fe36f3e8")
-	)
-	(wire
-		(pts
-			(xy 109.22 59.69) (xy 109.22 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d0f501a2-64e6-4b35-8b42-bdc5f2a68e16")
 	)
 	(polyline
 		(pts
@@ -23473,26 +23339,6 @@
 			(type default)
 		)
 		(uuid "d1ed2b19-01db-4af9-b63d-24019c0bce2d")
-	)
-	(wire
-		(pts
-			(xy 457.2 305.435) (xy 461.01 305.435)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d2ae6916-bccb-4c55-80cb-bab26dd1ee73")
-	)
-	(wire
-		(pts
-			(xy 184.15 133.35) (xy 191.77 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d3823651-1cfe-4351-8324-998500f8f675")
 	)
 	(polyline
 		(pts
@@ -23606,7 +23452,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 351.79) (xy 151.13 351.79)
+			(xy 143.51 351.79) (xy 151.13 351.79)
 		)
 		(stroke
 			(width 0)
@@ -23636,7 +23482,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 140.97) (xy 187.96 153.67)
+			(xy 187.96 140.97) (xy 187.96 152.4)
 		)
 		(stroke
 			(width 0)
@@ -23653,16 +23499,6 @@
 			(type default)
 		)
 		(uuid "dde4e8f8-19be-4322-8291-e1f422ba209a")
-	)
-	(wire
-		(pts
-			(xy 430.53 338.455) (xy 430.53 337.185)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "de5369e8-9c73-4ea5-a808-2e574c2be117")
 	)
 	(wire
 		(pts
@@ -23716,7 +23552,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 63.5) (xy 162.56 71.12)
+			(xy 162.56 59.69) (xy 162.56 69.85)
 		)
 		(stroke
 			(width 0)
@@ -23736,7 +23572,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 228.6) (xy 179.07 228.6)
+			(xy 148.59 228.6) (xy 176.53 228.6)
 		)
 		(stroke
 			(width 0)
@@ -23756,7 +23592,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 195.58) (xy 158.75 195.58)
+			(xy 151.13 195.58) (xy 154.94 195.58)
 		)
 		(stroke
 			(width 0)
@@ -23786,7 +23622,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 55.88) (xy 152.4 60.96)
+			(xy 152.4 54.61) (xy 152.4 57.15)
 		)
 		(stroke
 			(width 0)
@@ -23843,16 +23679,6 @@
 			(type default)
 		)
 		(uuid "e7d7273f-e5bf-4ada-8515-c95663b84509")
-	)
-	(wire
-		(pts
-			(xy 184.15 143.51) (xy 184.15 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7ecafb2-2512-48c6-96c8-c203dc6d1de5")
 	)
 	(wire
 		(pts
@@ -23994,16 +23820,6 @@
 		)
 		(uuid "ec2fefb5-ec07-4ea6-81db-783de3da1cde")
 	)
-	(wire
-		(pts
-			(xy 90.17 55.88) (xy 92.71 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ec4dde25-2a8e-4bc5-8f1e-439248060a51")
-	)
 	(polyline
 		(pts
 			(xy 453.39 110.49) (xy 453.39 162.56)
@@ -24013,16 +23829,6 @@
 			(type default)
 		)
 		(uuid "ecba0ab0-03ed-46be-aa20-7d2b284a0041")
-	)
-	(wire
-		(pts
-			(xy 171.45 154.94) (xy 171.45 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ecdc4414-950c-4389-92e8-f6175fd2fc12")
 	)
 	(polyline
 		(pts
@@ -24226,16 +24032,6 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 153.67) (xy 171.45 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa57dd1e-da4f-494b-b050-875748b683fd")
-	)
-	(wire
-		(pts
 			(xy 368.3 88.9) (xy 383.54 88.9)
 		)
 		(stroke
@@ -24296,16 +24092,6 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 140.97) (xy 236.22 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fcdb9014-a317-4fcb-a8dc-b3636a642f39")
-	)
-	(wire
-		(pts
 			(xy 320.04 254) (xy 328.93 254)
 		)
 		(stroke
@@ -24356,7 +24142,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 123.19) (xy 154.94 123.19)
+			(xy 151.13 124.46) (xy 154.94 124.46)
 		)
 		(stroke
 			(width 0)
@@ -24660,7 +24446,7 @@
 	)
 	(text "Power 3.3V"
 		(exclude_from_sim no)
-		(at 62.23 114.3 0)
+		(at 112.776 132.842 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -24728,7 +24514,7 @@
 	)
 	(text "RESET"
 		(exclude_from_sim no)
-		(at 154.94 74.93 0)
+		(at 152.146 73.152 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -24910,12 +24696,12 @@
 		(uuid "09efb7b5-2fe0-4eeb-95c0-393aa3c38806")
 	)
 	(label "EN"
-		(at 151.13 55.88 180)
+		(at 147.32 57.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "0a704335-2c2c-490b-8c41-a561c52a8898")
 	)
@@ -25040,7 +24826,7 @@
 		(uuid "2105ed55-cc49-48d8-8755-1951e1902106")
 	)
 	(label "TPS_VCOM_CTRL"
-		(at 76.2 208.28 0)
+		(at 77.47 208.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -25083,7 +24869,7 @@
 		(uuid "28291def-21b0-4b23-9dcc-00795834dd40")
 	)
 	(label "ESP_USB+"
-		(at 121.92 85.09 180)
+		(at 121.92 90.17 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -25093,7 +24879,7 @@
 		(uuid "2b1de38e-10c6-49bc-a9f7-466b82be0ef3")
 	)
 	(label "SD_D0"
-		(at 140.335 339.09 180)
+		(at 133.35 339.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -25101,7 +24887,7 @@
 				(bold yes)
 				(color 255 153 0 1)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "2b8a9328-bf4d-4205-8028-f3575c1bb6ea")
 	)
@@ -25136,7 +24922,7 @@
 		(uuid "3309d7a3-9495-4a69-bd39-be0df4dff48f")
 	)
 	(label "SD_D0"
-		(at 151.13 364.49 180)
+		(at 143.51 364.49 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -25144,7 +24930,7 @@
 				(bold yes)
 				(color 255 153 0 1)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "33e1befa-9e91-4c8c-ae8b-e422ccff2f97")
 	)
@@ -25172,12 +24958,12 @@
 		(uuid "367e34f1-dbcd-41fa-b1f8-951146389286")
 	)
 	(label "GPIO_3"
-		(at 143.51 342.265 0)
+		(at 149.86 342.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "37109d87-b5a3-4b0b-8800-8663bedbe65f")
 	)
@@ -25252,7 +25038,7 @@
 		(uuid "46d97126-ce8e-4bea-a364-cc55c461c6eb")
 	)
 	(label "GPIO_1"
-		(at 221.615 140.97 0)
+		(at 226.06 140.97 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -25416,7 +25202,7 @@
 		(uuid "66650f3c-ed86-4734-a159-655e8fd4450c")
 	)
 	(label "SD_CMD"
-		(at 151.13 354.33 180)
+		(at 143.51 354.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -25424,7 +25210,7 @@
 				(bold yes)
 				(color 255 153 0 1)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "66ab551e-f3ca-4d8f-aa57-01edbb15a9db")
 	)
@@ -25459,7 +25245,7 @@
 		(uuid "67a3eacc-c894-4918-a92c-2eb3458218b4")
 	)
 	(label "GPIO_2"
-		(at 150.495 339.09 180)
+		(at 149.86 339.09 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -25529,7 +25315,7 @@
 		(uuid "71d5b2d1-ed59-4007-bee7-986ca59bebde")
 	)
 	(label "SD_CS"
-		(at 149.86 351.79 180)
+		(at 143.51 351.79 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -25537,12 +25323,12 @@
 				(bold yes)
 				(color 255 153 0 1)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "72fa035e-c55f-49fb-9f3c-3e1dc5ba6bf4")
 	)
 	(label "SD_CLK"
-		(at 151.13 359.41 180)
+		(at 143.51 359.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -25550,7 +25336,7 @@
 				(bold yes)
 				(color 255 153 0 1)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "731a2dfe-3044-4f49-ab68-93b41497414c")
 	)
@@ -25679,7 +25465,7 @@
 		(uuid "87b49829-b4cf-46c0-bbb3-0f29cd2a3e56")
 	)
 	(label "IO0"
-		(at 466.09 305.435 180)
+		(at 468.63 306.07 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -25689,12 +25475,12 @@
 		(uuid "8a1623ed-f5ab-46d6-b76a-070e1b66b2c8")
 	)
 	(label "GPIO_46"
-		(at 467.36 337.185 90)
+		(at 467.36 336.55 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "8a5a7bc1-4374-48da-bbd0-d678fa3a269a")
 	)
@@ -25732,7 +25518,7 @@
 		(uuid "8ea5c99e-f3d8-46af-a319-ad933295b7a4")
 	)
 	(label "ESP_USB-"
-		(at 104.14 58.42 180)
+		(at 101.6 58.42 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -25855,7 +25641,7 @@
 		(uuid "9e0a5e00-4c1a-43a8-8d45-147258ce040a")
 	)
 	(label "ESP_USB-"
-		(at 80.01 85.09 0)
+		(at 80.01 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -26008,7 +25794,7 @@
 		(uuid "b5977fc3-18f4-4ce4-9e9e-6cc8e1e368f3")
 	)
 	(label "ESP_USB+"
-		(at 104.14 60.96 180)
+		(at 101.6 60.96 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -26038,7 +25824,7 @@
 		(uuid "b894464f-2061-4f73-9873-0e2331246788")
 	)
 	(label "TS"
-		(at 212.09 176.53 0)
+		(at 207.01 176.53 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -26078,7 +25864,7 @@
 		(uuid "bc0bf34b-6b8f-407f-814b-3308f57f0dac")
 	)
 	(label "SD_CLK"
-		(at 140.335 342.265 180)
+		(at 133.35 342.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -26086,7 +25872,7 @@
 				(bold yes)
 				(color 255 153 0 1)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "bec44728-4c48-4e88-a483-9ef616790f2b")
 	)
@@ -26260,12 +26046,12 @@
 		(uuid "e25bbe18-d0a5-4955-ad65-6aced4fe6a4e")
 	)
 	(label "GPIO_38"
-		(at 467.36 366.395 90)
+		(at 467.36 367.03 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "ee3dff2c-57b7-4c12-88fe-5cf3a0aeebee")
 	)
@@ -26290,7 +26076,7 @@
 		(uuid "f12944d0-5919-4a31-a126-2aa0bffc4b26")
 	)
 	(label "VPOS"
-		(at 158.75 195.58 180)
+		(at 161.29 195.58 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -26351,7 +26137,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 69.215 121.92 0)
+		(at 68.58 121.92 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -26359,7 +26145,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005d72494a")
 		(property "Reference" "C2"
-			(at 66.294 123.0884 0)
+			(at 65.659 123.0884 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26368,7 +26154,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 66.294 120.777 0)
+			(at 65.659 120.777 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26377,7 +26163,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 70.1802 125.73 0)
+			(at 69.5452 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26386,7 +26172,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 69.215 121.92 0)
+			(at 68.58 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26395,7 +26181,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 69.215 121.92 0)
+			(at 68.58 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26404,7 +26190,7 @@
 			)
 		)
 		(property "LCSC" "C15850"
-			(at 69.215 121.92 0)
+			(at 68.58 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26419,7 +26205,7 @@
 			(uuid "b419e763-6134-4d28-a58c-2cd13dbe42b4")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C2")
 					(unit 1)
@@ -26497,7 +26283,7 @@
 			(uuid "0babbca9-c718-46c7-8911-f84c39c9b3a5")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C3")
 					(unit 1)
@@ -26563,7 +26349,7 @@
 			(uuid "7a5a5e62-e5e1-410c-87fc-50cda6a466cb")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR0115")
 					(unit 1)
@@ -26641,7 +26427,7 @@
 			(uuid "ce652335-1469-49d9-97e2-53dfa1b2e8ed")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C17")
 					(unit 1)
@@ -26719,7 +26505,7 @@
 			(uuid "84d47db6-16c9-4d3c-9513-f3a52eed39c9")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C18")
 					(unit 1)
@@ -26797,7 +26583,7 @@
 			(uuid "be644686-cf61-4fff-8dc2-27814c089f5e")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "R10")
 					(unit 1)
@@ -26807,7 +26593,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 247.65 147.32 0)
+		(at 246.38 144.78 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -26816,7 +26602,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005ff94231")
 		(property "Reference" "C23"
-			(at 255.27 147.32 0)
+			(at 254 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26825,7 +26611,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 256.54 144.78 0)
+			(at 255.27 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26834,7 +26620,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 248.6152 143.51 0)
+			(at 247.3452 140.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26843,7 +26629,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 247.65 147.32 0)
+			(at 246.38 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26852,7 +26638,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 247.65 147.32 0)
+			(at 246.38 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26861,7 +26647,7 @@
 			)
 		)
 		(property "LCSC" "C49678"
-			(at 247.65 147.32 90)
+			(at 246.38 144.78 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26876,7 +26662,7 @@
 			(uuid "d165ed0b-0b60-41f1-b721-6adecf9b5dc4")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C23")
 					(unit 1)
@@ -27092,7 +26878,7 @@
 			(uuid "09eb7a03-c5ea-4ead-b0a5-11333ab5c143")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "U3")
 					(unit 1)
@@ -27102,7 +26888,7 @@
 	)
 	(symbol
 		(lib_id "Device:L")
-		(at 166.37 203.2 270)
+		(at 168.91 203.2 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -27110,7 +26896,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000060856400")
 		(property "Reference" "L2"
-			(at 166.37 198.6026 90)
+			(at 168.91 198.6026 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27118,7 +26904,7 @@
 			)
 		)
 		(property "Value" "2.2uH"
-			(at 166.37 200.914 90)
+			(at 168.91 200.914 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27126,7 +26912,7 @@
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_Taiyo-Yuden_NR-40xx_HandSoldering"
-			(at 166.37 203.2 0)
+			(at 168.91 203.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27135,7 +26921,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 166.37 203.2 0)
+			(at 168.91 203.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27144,7 +26930,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 166.37 203.2 0)
+			(at 168.91 203.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27153,7 +26939,7 @@
 			)
 		)
 		(property "LCSC" "C92959"
-			(at 166.37 203.2 90)
+			(at 168.91 203.2 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27168,7 +26954,7 @@
 			(uuid "9170fc2b-a9e7-4e98-bb9d-2e7d533f20a8")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "L2")
 					(unit 1)
@@ -27178,7 +26964,7 @@
 	)
 	(symbol
 		(lib_id "Diode:MBR0540")
-		(at 158.75 199.39 270)
+		(at 154.94 199.39 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -27186,7 +26972,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000608b1299")
 		(property "Reference" "D4"
-			(at 162.56 196.85 90)
+			(at 157.988 198.374 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27194,16 +26980,15 @@
 			)
 		)
 		(property "Value" "MBR0540"
-			(at 158.75 204.47 90)
+			(at 161.036 200.406 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 154.305 199.39 0)
+			(at 150.495 199.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27212,7 +26997,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.mccsemi.com/up_pdf/MBR0520~MBR0580(SOD123).pdf"
-			(at 158.75 199.39 0)
+			(at 154.94 199.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27221,7 +27006,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 158.75 199.39 0)
+			(at 154.94 199.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27230,7 +27015,7 @@
 			)
 		)
 		(property "LCSC" "C21353"
-			(at 158.75 199.39 0)
+			(at 154.94 199.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27245,7 +27030,7 @@
 			(uuid "97e96fc2-fccb-47d7-815f-f2e56a38d261")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "D4")
 					(unit 1)
@@ -27312,7 +27097,7 @@
 			(uuid "def12398-9981-4e3d-b246-c65e9cd32ffa")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR0101")
 					(unit 1)
@@ -27338,12 +27123,11 @@
 			)
 		)
 		(property "Value" "MBR0540"
-			(at 185.42 216.535 0)
+			(at 184.658 217.678 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
@@ -27389,7 +27173,7 @@
 			(uuid "b5ffce4f-d8e0-4448-b59e-48a50e690551")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "D5")
 					(unit 1)
@@ -27415,12 +27199,11 @@
 			)
 		)
 		(property "Value" "MBR0540"
-			(at 193.04 216.535 0)
+			(at 194.818 217.678 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
@@ -27466,7 +27249,7 @@
 			(uuid "84e0e752-3ac9-4fca-ab3a-555e196a2495")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "D6")
 					(unit 1)
@@ -27545,7 +27328,7 @@
 			(uuid "21fcc177-a586-43ab-b28e-a48fa5df16bb")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C29")
 					(unit 1)
@@ -27623,7 +27406,7 @@
 			(uuid "7d30f06c-18e1-440b-b352-54f5b8d54997")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C25")
 					(unit 1)
@@ -27701,7 +27484,7 @@
 			(uuid "68a1b0d2-aa9e-417c-b45a-fe76a0c15078")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "R24")
 					(unit 1)
@@ -27779,7 +27562,7 @@
 			(uuid "d98e5464-7063-47dd-b6e1-41dab0f03853")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "R23")
 					(unit 1)
@@ -27858,7 +27641,7 @@
 			(uuid "efbc357d-cd5c-4427-a15a-e18d0effb8be")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C28")
 					(unit 1)
@@ -27933,7 +27716,7 @@
 			(uuid "8c248887-a3d3-46b1-b698-7955600457d2")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "TP1")
 					(unit 1)
@@ -28008,7 +27791,7 @@
 			(uuid "bcce02de-a3c1-4a7b-9898-de631695d94b")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "TP3")
 					(unit 1)
@@ -28083,7 +27866,7 @@
 			(uuid "069372e9-68c3-4cae-9bca-d4f5ceb79142")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "TP2")
 					(unit 1)
@@ -28158,7 +27941,7 @@
 			(uuid "79a6fd32-1c0d-4e62-8291-dfc104e5b615")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "TP4")
 					(unit 1)
@@ -28233,7 +28016,7 @@
 			(uuid "a5fb739f-1f11-48c3-8c6f-5f7a851363a6")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "TP5")
 					(unit 1)
@@ -28312,7 +28095,7 @@
 			(uuid "9bb4b91b-6789-4138-a944-d7499bf94ee6")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C26")
 					(unit 1)
@@ -28391,7 +28174,7 @@
 			(uuid "b716745e-9418-4a47-aabe-33b650e72a7b")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "TH1")
 					(unit 1)
@@ -28470,7 +28253,7 @@
 			(uuid "3837d7a5-c77d-494a-bfe0-6f0ea671d48b")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "R18")
 					(unit 1)
@@ -28548,7 +28331,7 @@
 			(uuid "7e455868-4b45-4e9b-8ea0-6379acbad944")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "R8")
 					(unit 1)
@@ -28645,7 +28428,7 @@
 			(uuid "4b893f67-71cc-4343-9fb3-742a64a31ab9")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "U11")
 					(unit 1)
@@ -28723,7 +28506,7 @@
 			(uuid "07ca47df-40b5-4410-ae64-c528261d1740")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "R3")
 					(unit 1)
@@ -28801,7 +28584,7 @@
 			(uuid "63860b06-57ad-476e-8a9b-1b1b27f8e26d")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C12")
 					(unit 1)
@@ -28811,7 +28594,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 151.13 127 90)
+		(at 151.13 128.27 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -28819,7 +28602,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000062cc099d")
 		(property "Reference" "D9"
-			(at 154.94 125.73 90)
+			(at 154.94 127 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28828,7 +28611,7 @@
 			)
 		)
 		(property "Value" "LED RED"
-			(at 154.94 128.0414 90)
+			(at 154.94 129.3114 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28837,7 +28620,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
-			(at 151.13 127 0)
+			(at 151.13 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28846,7 +28629,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 151.13 127 0)
+			(at 151.13 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28855,7 +28638,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 151.13 127 0)
+			(at 151.13 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28864,7 +28647,7 @@
 			)
 		)
 		(property "LCSC" " C84256"
-			(at 151.13 127 90)
+			(at 151.13 128.27 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28879,7 +28662,7 @@
 			(uuid "2e56f694-155b-4086-8911-0af7cf106b05")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "D9")
 					(unit 1)
@@ -28889,7 +28672,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 143.51 127 90)
+		(at 143.51 128.27 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -28897,7 +28680,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000062d0224c")
 		(property "Reference" "D8"
-			(at 138.43 125.73 90)
+			(at 138.43 127 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28906,7 +28689,7 @@
 			)
 		)
 		(property "Value" "LED GREEN"
-			(at 130.81 128.27 90)
+			(at 130.81 129.54 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28915,7 +28698,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
-			(at 143.51 127 0)
+			(at 143.51 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28924,7 +28707,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 143.51 127 0)
+			(at 143.51 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28933,7 +28716,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 143.51 127 0)
+			(at 143.51 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28942,7 +28725,7 @@
 			)
 		)
 		(property "LCSC" "C2297"
-			(at 143.51 127 90)
+			(at 143.51 128.27 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28957,7 +28740,7 @@
 			(uuid "9a14edc9-910b-414b-bbcc-31cdd7598bfa")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "D8")
 					(unit 1)
@@ -29033,7 +28816,7 @@
 			(uuid "0c5cba30-513e-4dc3-b653-fff6cbdbce2b")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "L1")
 					(unit 1)
@@ -29099,7 +28882,7 @@
 			(uuid "b968be15-7618-4245-978b-a6be84e63b11")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR0105")
 					(unit 1)
@@ -29117,7 +28900,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000062f8b189")
 		(property "Reference" "D1"
-			(at 156.21 236.22 0)
+			(at 155.956 234.696 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29125,12 +28908,11 @@
 			)
 		)
 		(property "Value" "MBR0540"
-			(at 156.21 242.57 0)
+			(at 159.004 236.474 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
@@ -29176,7 +28958,7 @@
 			(uuid "6018d25f-2db1-476f-9ca5-27e724e438e1")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "D1")
 					(unit 1)
@@ -29186,7 +28968,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 184.15 148.59 180)
+		(at 184.15 147.32 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -29194,7 +28976,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000062fe7bab")
 		(property "Reference" "R9"
-			(at 181.61 147.32 90)
+			(at 181.61 146.05 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29203,7 +28985,7 @@
 			)
 		)
 		(property "Value" "3.83k"
-			(at 186.69 147.32 90)
+			(at 186.69 146.05 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29212,7 +28994,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 185.928 148.59 90)
+			(at 185.928 147.32 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29221,7 +29003,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 184.15 148.59 0)
+			(at 184.15 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29230,7 +29012,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 184.15 148.59 0)
+			(at 184.15 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29239,7 +29021,7 @@
 			)
 		)
 		(property "LCSC" "C103591"
-			(at 184.15 148.59 90)
+			(at 184.15 147.32 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29254,7 +29036,7 @@
 			(uuid "27713c5c-4d2d-472f-a735-bab979a2676e")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "R9")
 					(unit 1)
@@ -29265,7 +29047,7 @@
 	(symbol
 		(lib_name "GND_58")
 		(lib_id "power:GND")
-		(at 171.45 154.94 0)
+		(at 171.45 152.4 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -29273,7 +29055,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006306e485")
 		(property "Reference" "#PWR011"
-			(at 171.45 161.29 0)
+			(at 171.45 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29282,7 +29064,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 171.577 159.3342 0)
+			(at 171.577 156.7942 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29290,7 +29072,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 171.45 154.94 0)
+			(at 171.45 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29299,7 +29081,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 171.45 154.94 0)
+			(at 171.45 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29308,7 +29090,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 171.45 154.94 0)
+			(at 171.45 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29320,7 +29102,7 @@
 			(uuid "797697ed-00a5-4422-90e6-2f8f5c839ce6")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR011")
 					(unit 1)
@@ -29338,7 +29120,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000063ad8e49")
 		(property "Reference" "D2"
-			(at 182.88 231.14 0)
+			(at 182.626 231.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29346,12 +29128,11 @@
 			)
 		)
 		(property "Value" "MBR0540"
-			(at 182.88 224.79 0)
+			(at 181.864 232.664 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
@@ -29397,7 +29178,7 @@
 			(uuid "3ef2b01d-ef1f-4561-8816-a7d7e046c47d")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "D2")
 					(unit 1)
@@ -29423,12 +29204,11 @@
 			)
 		)
 		(property "Value" "MBR0540"
-			(at 190.5 224.79 0)
+			(at 191.516 232.664 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
@@ -29474,7 +29254,7 @@
 			(uuid "f35c2626-2e35-4cbd-afd0-6a4003ace18e")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "D3")
 					(unit 1)
@@ -29552,7 +29332,7 @@
 			(uuid "7334abf3-dccf-465a-80b4-135c7aa07864")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C20")
 					(unit 1)
@@ -29562,7 +29342,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 179.07 238.76 0)
+		(at 176.53 241.3 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -29571,7 +29351,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006470fa39")
 		(property "Reference" "C30"
-			(at 184.15 240.03 0)
+			(at 181.61 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29580,7 +29360,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 181.864 237.49 0)
+			(at 179.324 240.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29589,7 +29369,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 178.1048 242.57 0)
+			(at 175.5648 245.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29598,7 +29378,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 179.07 238.76 0)
+			(at 176.53 241.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29607,7 +29387,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 179.07 238.76 0)
+			(at 176.53 241.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29616,7 +29396,7 @@
 			)
 		)
 		(property "LCSC" "C49678"
-			(at 179.07 238.76 0)
+			(at 176.53 241.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29631,7 +29411,7 @@
 			(uuid "16c27850-62e5-42f2-8d0c-3f087a7252de")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C30")
 					(unit 1)
@@ -29641,7 +29421,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 198.12 243.84 0)
+		(at 198.12 242.57 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -29649,7 +29429,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000658b467b")
 		(property "Reference" "R20"
-			(at 199.898 242.6716 0)
+			(at 199.898 241.4016 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29658,7 +29438,7 @@
 			)
 		)
 		(property "Value" "52.3k"
-			(at 199.898 244.983 0)
+			(at 199.898 243.713 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29667,7 +29447,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 196.342 243.84 90)
+			(at 196.342 242.57 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29676,7 +29456,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 198.12 243.84 0)
+			(at 198.12 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29685,7 +29465,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 198.12 243.84 0)
+			(at 198.12 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29694,7 +29474,7 @@
 			)
 		)
 		(property "LCSC" "C23196"
-			(at 198.12 243.84 0)
+			(at 198.12 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29709,7 +29489,7 @@
 			(uuid "81a859ce-1a9f-4ee2-8893-1c0b8972b3c9")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "R20")
 					(unit 1)
@@ -29719,7 +29499,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 198.12 236.22 0)
+		(at 198.12 234.95 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -29727,7 +29507,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000658b4682")
 		(property "Reference" "R19"
-			(at 199.898 235.0516 0)
+			(at 199.898 233.7816 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29736,7 +29516,7 @@
 			)
 		)
 		(property "Value" "1M"
-			(at 199.898 237.363 0)
+			(at 199.898 236.093 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29745,7 +29525,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 196.342 236.22 90)
+			(at 196.342 234.95 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29754,7 +29534,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 198.12 236.22 0)
+			(at 198.12 234.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29763,7 +29543,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 198.12 236.22 0)
+			(at 198.12 234.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29772,7 +29552,7 @@
 			)
 		)
 		(property "LCSC" "C22935"
-			(at 198.12 236.22 0)
+			(at 198.12 234.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29787,7 +29567,7 @@
 			(uuid "60abc658-1906-4c72-a4f3-d40fcfd1b446")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "R19")
 					(unit 1)
@@ -29798,7 +29578,7 @@
 	(symbol
 		(lib_name "GND_57")
 		(lib_id "power:GND")
-		(at 198.12 247.65 0)
+		(at 198.12 246.38 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -29806,7 +29586,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000065e9a59c")
 		(property "Reference" "#PWR0113"
-			(at 198.12 254 0)
+			(at 198.12 252.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29815,7 +29595,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 194.31 250.19 0)
+			(at 194.31 248.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29823,7 +29603,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 198.12 247.65 0)
+			(at 198.12 246.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29832,7 +29612,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 198.12 247.65 0)
+			(at 198.12 246.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29841,7 +29621,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 198.12 247.65 0)
+			(at 198.12 246.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29853,7 +29633,7 @@
 			(uuid "9e9feb02-7709-41b9-8065-23e1f110a492")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR0113")
 					(unit 1)
@@ -29863,7 +29643,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N5817")
-		(at 139.7 123.19 180)
+		(at 139.7 124.46 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -29871,7 +29651,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000065efcf6e")
 		(property "Reference" "D10"
-			(at 140.97 118.11 0)
+			(at 140.97 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29880,7 +29660,7 @@
 			)
 		)
 		(property "Value" "1N5817"
-			(at 142.24 120.65 0)
+			(at 142.24 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29889,7 +29669,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 139.7 118.745 0)
+			(at 139.7 120.015 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29898,7 +29678,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.vishay.com/docs/88525/1n5817.pdf"
-			(at 139.7 123.19 0)
+			(at 139.7 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29907,7 +29687,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 139.7 123.19 0)
+			(at 139.7 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29916,7 +29696,7 @@
 			)
 		)
 		(property "LCSC" " C8598"
-			(at 139.7 123.19 90)
+			(at 139.7 124.46 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29931,7 +29711,7 @@
 			(uuid "18ed40ff-dd85-4777-a537-d95aed1587e1")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "D10")
 					(unit 1)
@@ -29942,7 +29722,7 @@
 	(symbol
 		(lib_name "GND_56")
 		(lib_id "power:GND")
-		(at 179.07 242.57 0)
+		(at 176.53 245.11 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -29950,7 +29730,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006601d0b8")
 		(property "Reference" "#PWR0122"
-			(at 179.07 248.92 0)
+			(at 176.53 251.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29959,7 +29739,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 179.07 246.38 0)
+			(at 176.53 248.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29967,7 +29747,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 179.07 242.57 0)
+			(at 176.53 245.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29976,7 +29756,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 179.07 242.57 0)
+			(at 176.53 245.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29985,7 +29765,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 179.07 242.57 0)
+			(at 176.53 245.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29997,7 +29777,7 @@
 			(uuid "c481e12a-8fa1-4dfc-8cd8-4c5c0b96b618")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR0122")
 					(unit 1)
@@ -30064,7 +29844,7 @@
 			(uuid "6ecbb364-86c8-4057-9ddf-401d6abd8b32")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR0123")
 					(unit 1)
@@ -30142,7 +29922,7 @@
 			(uuid "ce0ec37a-5829-4991-9f45-9e141f49d2a0")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C4")
 					(unit 1)
@@ -30152,7 +29932,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 236.22 147.32 0)
+		(at 236.22 144.78 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -30160,7 +29940,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006653bffd")
 		(property "Reference" "R22"
-			(at 237.998 146.1516 0)
+			(at 237.998 143.6116 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30169,7 +29949,7 @@
 			)
 		)
 		(property "Value" "150k"
-			(at 237.998 148.463 0)
+			(at 237.998 145.923 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30178,7 +29958,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 234.442 147.32 90)
+			(at 234.442 144.78 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30187,7 +29967,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 236.22 147.32 0)
+			(at 236.22 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30196,7 +29976,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 236.22 147.32 0)
+			(at 236.22 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30205,7 +29985,7 @@
 			)
 		)
 		(property "LCSC" "C22807"
-			(at 236.22 147.32 0)
+			(at 236.22 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30220,7 +30000,7 @@
 			(uuid "eefdd40f-1c86-4b2e-8562-eb5d7d9fd49e")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "R22")
 					(unit 1)
@@ -30230,7 +30010,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 236.22 134.62 0)
+		(at 236.22 137.16 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -30238,7 +30018,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000066586d13")
 		(property "Reference" "R21"
-			(at 237.998 133.4516 0)
+			(at 237.998 135.9916 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30247,7 +30027,7 @@
 			)
 		)
 		(property "Value" "680k"
-			(at 237.998 135.763 0)
+			(at 237.998 138.303 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30256,7 +30036,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 234.442 134.62 90)
+			(at 234.442 137.16 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30265,7 +30045,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 236.22 134.62 0)
+			(at 236.22 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30274,7 +30054,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 236.22 134.62 0)
+			(at 236.22 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30283,7 +30063,7 @@
 			)
 		)
 		(property "LCSC" "C25822"
-			(at 236.22 134.62 0)
+			(at 236.22 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30298,7 +30078,7 @@
 			(uuid "6b350c45-4397-4648-88aa-be3fc3dba21a")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "R21")
 					(unit 1)
@@ -30376,7 +30156,7 @@
 			(uuid "bfbe82a1-2b12-49e1-bc56-ee6831deb4c5")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C11")
 					(unit 1)
@@ -30387,7 +30167,7 @@
 	(symbol
 		(lib_name "GND_54")
 		(lib_id "power:GND")
-		(at 236.22 153.67 0)
+		(at 236.22 148.59 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -30395,7 +30175,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000666fdc76")
 		(property "Reference" "#PWR0121"
-			(at 236.22 160.02 0)
+			(at 236.22 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30404,7 +30184,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 236.347 158.0642 0)
+			(at 236.347 152.9842 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30412,7 +30192,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 236.22 153.67 0)
+			(at 236.22 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30421,7 +30201,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 236.22 153.67 0)
+			(at 236.22 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30430,7 +30210,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 236.22 153.67 0)
+			(at 236.22 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30442,7 +30222,7 @@
 			(uuid "0631eab1-a5c3-4f88-bae2-ec5b8cbb9cb8")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR0121")
 					(unit 1)
@@ -30508,7 +30288,7 @@
 			(uuid "d77bcc49-2cf2-49d5-b5d5-c75d52601c3a")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR0124")
 					(unit 1)
@@ -30574,7 +30354,7 @@
 			(uuid "6c806d7b-7bb5-42fa-8103-91faa1203499")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR0127")
 					(unit 1)
@@ -30584,7 +30364,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 151.13 123.19 0)
+		(at 151.13 124.46 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -30592,7 +30372,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000066a7d201")
 		(property "Reference" "#FLG0103"
-			(at 151.13 121.285 0)
+			(at 151.13 122.555 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30601,7 +30381,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 146.05 119.38 0)
+			(at 146.05 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30610,7 +30390,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 151.13 123.19 0)
+			(at 151.13 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30619,7 +30399,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 151.13 123.19 0)
+			(at 151.13 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30628,7 +30408,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 151.13 123.19 0)
+			(at 151.13 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30640,7 +30420,7 @@
 			(uuid "ceba0ff0-19ab-4d0c-8a4b-eb8e230ef18e")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#FLG0103")
 					(unit 1)
@@ -30706,7 +30486,7 @@
 			(uuid "9b4676fc-498b-4bdd-806e-d627a0442bcd")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR0129")
 					(unit 1)
@@ -30772,7 +30552,7 @@
 			(uuid "cf463148-c674-4774-8853-15f6e70082ce")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR0131")
 					(unit 1)
@@ -30851,7 +30631,7 @@
 			(uuid "d49baf70-f42f-4baf-b578-11ced4e28e14")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C19")
 					(unit 1)
@@ -30917,7 +30697,7 @@
 			(uuid "e36143ba-dcc8-4e4b-94b9-2aa88a5136cc")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR0133")
 					(unit 1)
@@ -30995,7 +30775,7 @@
 			(uuid "e55d5598-83e7-423f-bdec-df6cee42191e")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "R4")
 					(unit 1)
@@ -31073,7 +30853,7 @@
 			(uuid "9e14f44b-1411-4f5d-811f-c56233f91e24")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "R6")
 					(unit 1)
@@ -31151,7 +30931,7 @@
 			(uuid "59b2b5f5-6c09-433d-86f3-6a213516b470")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C10")
 					(unit 1)
@@ -31230,7 +31010,7 @@
 			(uuid "4ced3346-0d86-4072-a88e-3636e0e47276")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "R26")
 					(unit 1)
@@ -31309,7 +31089,7 @@
 			(uuid "d8873f0f-783a-491d-a70f-803fa724db91")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "R28")
 					(unit 1)
@@ -31388,7 +31168,7 @@
 			(uuid "9ced13a5-a595-4b0e-9112-c064943bf768")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "R27")
 					(unit 1)
@@ -31467,7 +31247,7 @@
 			(uuid "1cf11688-b95b-45c0-b16a-19da4703b814")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "R29")
 					(unit 1)
@@ -31545,7 +31325,7 @@
 			(uuid "a53e1492-397d-4e7f-baaa-a7222e367e66")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C34")
 					(unit 1)
@@ -31623,7 +31403,7 @@
 			(uuid "b55527b8-9e1e-46ae-8b03-74bf61d121c5")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C35")
 					(unit 1)
@@ -31701,7 +31481,7 @@
 			(uuid "a41dd8b4-4106-499b-8c79-11603272ee74")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C37")
 					(unit 1)
@@ -31779,7 +31559,7 @@
 			(uuid "eb587833-12e7-4a64-886b-265d55dabb6f")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C36")
 					(unit 1)
@@ -31858,7 +31638,7 @@
 			(uuid "51bba160-4f86-4d86-8aba-98720517cbc6")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "R30")
 					(unit 1)
@@ -31936,7 +31716,7 @@
 			(uuid "a7320818-9dbf-4700-be71-a0ce516e1e12")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C38")
 					(unit 1)
@@ -32002,7 +31782,7 @@
 			(uuid "d49e9174-594a-46fb-9e29-eb398df4d9d4")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR04")
 					(unit 1)
@@ -32068,7 +31848,7 @@
 			(uuid "869adb13-faf1-4145-8649-fbd310d7239a")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR02")
 					(unit 1)
@@ -32134,7 +31914,7 @@
 			(uuid "351dc385-b3e7-4a8b-8cc5-f8fcdade195a")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR98")
 					(unit 1)
@@ -32250,7 +32030,7 @@
 			(uuid "244d4a92-edb3-4d7b-9a12-60c304035423")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "J5")
 					(unit 1)
@@ -32316,7 +32096,7 @@
 			(uuid "ce13185e-dd8e-45e2-b408-c29cec1b5baf")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR90")
 					(unit 1)
@@ -32382,7 +32162,7 @@
 			(uuid "4be57f50-0cc6-49fd-b1ac-518d6395a99a")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR86")
 					(unit 1)
@@ -32625,7 +32405,7 @@
 			(uuid "d7dd8bd6-7af1-4222-be1f-882a20efefae")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "CN1")
 					(unit 1)
@@ -32691,7 +32471,7 @@
 			(uuid "32ea3091-e4b2-4c78-8c33-daf64c01c6c3")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR24")
 					(unit 1)
@@ -32757,7 +32537,7 @@
 			(uuid "a01bb119-e275-442b-ab7c-4ee002d81910")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR35")
 					(unit 1)
@@ -32831,7 +32611,7 @@
 			(uuid "f5665d4c-a615-4632-a5b3-55d6702c05eb")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR100")
 					(unit 1)
@@ -32904,7 +32684,7 @@
 			)
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "H4")
 					(unit 1)
@@ -32914,7 +32694,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 160.02 55.88 270)
+		(at 158.75 57.15 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -32922,7 +32702,7 @@
 		(dnp no)
 		(uuid "0a3ca9eb-74d8-462c-aafa-4c426a1d15d5")
 		(property "Reference" "C14"
-			(at 161.29 52.07 90)
+			(at 157.48 55.88 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -32931,7 +32711,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 165.1 54.61 90)
+			(at 163.83 55.88 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -32940,7 +32720,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 156.21 56.8452 0)
+			(at 154.94 58.1152 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -32949,7 +32729,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 160.02 55.88 0)
+			(at 158.75 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -32958,7 +32738,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 160.02 55.88 0)
+			(at 158.75 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -32967,7 +32747,7 @@
 			)
 		)
 		(property "LCSC" "C162161"
-			(at 160.02 55.88 0)
+			(at 158.75 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -32982,7 +32762,7 @@
 			(uuid "9d719527-9cbe-446f-8be1-650889cb4c83")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C14")
 					(unit 1)
@@ -33048,7 +32828,7 @@
 			(uuid "858b7f9a-8891-4511-88ad-4472e7217762")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR106")
 					(unit 1)
@@ -33059,7 +32839,7 @@
 	(symbol
 		(lib_name "GND_46")
 		(lib_id "power:GND")
-		(at 427.355 305.435 0)
+		(at 429.26 308.61 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -33067,7 +32847,7 @@
 		(dnp no)
 		(uuid "0b909658-e2b7-459a-aefe-790a85daf598")
 		(property "Reference" "#PWR044"
-			(at 427.355 311.785 0)
+			(at 429.26 314.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33076,7 +32856,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 427.355 309.245 0)
+			(at 429.26 312.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33084,7 +32864,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 427.355 305.435 0)
+			(at 429.26 308.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33093,7 +32873,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 427.355 305.435 0)
+			(at 429.26 308.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33102,7 +32882,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 427.355 305.435 0)
+			(at 429.26 308.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33114,7 +32894,7 @@
 			(uuid "72b8451a-94d2-46ae-b3d9-294157b36ced")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR044")
 					(unit 1)
@@ -33124,7 +32904,7 @@
 	)
 	(symbol
 		(lib_id "epdiy:RT9080-33GJ5")
-		(at 74.295 118.11 0)
+		(at 73.66 118.11 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -33132,7 +32912,7 @@
 		(dnp no)
 		(uuid "0c544f19-3f5e-47db-be6b-c45f2e86102f")
 		(property "Reference" "U1"
-			(at 92.075 127 0)
+			(at 91.44 127 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -33140,7 +32920,7 @@
 			)
 		)
 		(property "Value" "RT9080-33GJ5"
-			(at 92.075 129.9934 0)
+			(at 91.44 129.9934 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -33148,7 +32928,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:TSOT-23-5"
-			(at 94.615 112.014 0)
+			(at 93.98 112.014 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -33157,7 +32937,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.295 118.11 0)
+			(at 73.66 118.11 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -33165,7 +32945,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 74.295 118.11 0)
+			(at 73.66 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33174,7 +32954,7 @@
 			)
 		)
 		(property "LCSC" "C841192"
-			(at 74.295 118.11 0)
+			(at 73.66 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33198,7 +32978,7 @@
 			(uuid "71158639-42fb-4a03-a28a-6e2d713b876e")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "U1")
 					(unit 1)
@@ -33264,7 +33044,7 @@
 			(uuid "47e56d34-b244-4c5b-a8c6-b93515116aee")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR79")
 					(unit 1)
@@ -33338,7 +33118,7 @@
 			(uuid "c1c16df9-4f67-4792-894f-b3ef145e0131")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR103")
 					(unit 1)
@@ -33404,7 +33184,7 @@
 			(uuid "ba183eb3-006a-4170-90c9-33c7ba4aed5b")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR013")
 					(unit 1)
@@ -33414,7 +33194,7 @@
 	)
 	(symbol
 		(lib_id "Side-button:K2-1806SQ-A2DW-04")
-		(at 447.04 310.515 0)
+		(at 447.04 311.15 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -33423,7 +33203,7 @@
 		(fields_autoplaced yes)
 		(uuid "13b30138-0408-42c0-8b17-126f1f4f6175")
 		(property "Reference" "SW3"
-			(at 447.04 299.8975 0)
+			(at 447.04 300.5325 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33431,7 +33211,7 @@
 			)
 		)
 		(property "Value" "K2-1806SQ-A2DW-04"
-			(at 447.04 302.3218 0)
+			(at 447.04 302.9568 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33439,7 +33219,7 @@
 			)
 		)
 		(property "Footprint" "footprints:C5143621_KEY-SMD_TS24ZJ"
-			(at 447.04 323.215 0)
+			(at 447.04 323.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33448,7 +33228,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 447.04 310.515 0)
+			(at 447.04 311.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33457,7 +33237,7 @@
 			)
 		)
 		(property "Description" "ex C5143621 bad footprint. new C19100323"
-			(at 447.04 310.515 0)
+			(at 447.04 311.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33466,7 +33246,7 @@
 			)
 		)
 		(property "LCSC Part" "C5143621"
-			(at 447.04 325.755 0)
+			(at 447.04 326.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33556,7 +33336,7 @@
 			(uuid "fd40a70e-e1f1-45ff-8d13-37890f5fb3e5")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR58")
 					(unit 1)
@@ -33635,7 +33415,7 @@
 			(uuid "ff0f52ec-60f2-4479-810a-b3d29b68d186")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C13")
 					(unit 1)
@@ -33701,7 +33481,7 @@
 			(uuid "b10493a1-7ab5-4a9a-911f-bfe1c478cc69")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR54")
 					(unit 1)
@@ -33833,7 +33613,7 @@
 			(uuid "19b2b2ae-1e37-45af-8e08-d2efea078340")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR83")
 					(unit 1)
@@ -33899,7 +33679,7 @@
 			(uuid "14b4b881-caa1-48af-a0d6-09442ffe4a75")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR028")
 					(unit 1)
@@ -33965,7 +33745,7 @@
 			(uuid "e1e357a3-9027-4090-b239-254fa01d4ae7")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR102")
 					(unit 1)
@@ -34043,7 +33823,7 @@
 			(uuid "fcd0522d-57f4-4412-a88d-857d6d27de33")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C39")
 					(unit 1)
@@ -34053,7 +33833,7 @@
 	)
 	(symbol
 		(lib_id "power:-24V")
-		(at 198.12 232.41 0)
+		(at 198.12 231.14 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -34062,7 +33842,7 @@
 		(fields_autoplaced yes)
 		(uuid "26e871c5-de46-45c6-85b9-157bc2b78891")
 		(property "Reference" "#PWR97"
-			(at 198.12 236.22 0)
+			(at 198.12 234.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -34071,7 +33851,7 @@
 			)
 		)
 		(property "Value" "-20V"
-			(at 198.12 227.33 0)
+			(at 198.12 226.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -34079,7 +33859,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 198.12 232.41 0)
+			(at 198.12 231.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -34088,7 +33868,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 198.12 232.41 0)
+			(at 198.12 231.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -34097,7 +33877,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"-20V\""
-			(at 198.12 232.41 0)
+			(at 198.12 231.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -34106,7 +33886,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 198.12 232.41 0)
+			(at 198.12 231.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -34117,7 +33897,7 @@
 			(uuid "04adbc1f-d46a-45b9-a07e-1bfbec963754")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR97")
 					(unit 1)
@@ -34291,7 +34071,7 @@
 			(uuid "b9d1ad32-a77b-4a19-8c3c-3b34a2925eb1")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "U10")
 					(unit 1)
@@ -34357,7 +34137,7 @@
 			(uuid "d4f5d56b-faa3-480c-ae45-e3ac50882711")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR57")
 					(unit 1)
@@ -34367,7 +34147,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 434.34 366.395 270)
+		(at 434.34 367.03 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -34375,7 +34155,7 @@
 		(dnp no)
 		(uuid "28a9d04a-561d-48e5-9573-d2d282379f53")
 		(property "Reference" "R15"
-			(at 434.34 368.427 90)
+			(at 434.34 369.062 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -34383,7 +34163,7 @@
 			)
 		)
 		(property "Value" "10K"
-			(at 434.34 366.141 90)
+			(at 434.34 366.776 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -34391,7 +34171,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 434.34 364.617 90)
+			(at 434.34 365.252 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -34400,7 +34180,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/26547-0603WAF1002T5E/C25804"
-			(at 434.34 366.395 0)
+			(at 434.34 367.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -34409,7 +34189,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 434.34 366.395 0)
+			(at 434.34 367.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -34418,7 +34198,7 @@
 			)
 		)
 		(property "LCSC" "C25804"
-			(at 434.34 366.395 90)
+			(at 434.34 367.03 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -34433,7 +34213,7 @@
 			(uuid "bf3092af-4332-41f5-81ed-50d52d9cd571")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "R15")
 					(unit 1)
@@ -34500,7 +34280,7 @@
 			(uuid "22d50d4d-2a3f-4274-82dd-f233d2b8bb2e")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#FLG2")
 					(unit 1)
@@ -34566,7 +34346,7 @@
 			(uuid "94e63082-4d32-4382-b15c-473045f20269")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR041")
 					(unit 1)
@@ -34632,7 +34412,7 @@
 			(uuid "cffcf89f-1898-4c0b-ab71-76b6be65f461")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR040")
 					(unit 1)
@@ -34642,7 +34422,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 434.34 337.185 270)
+		(at 434.34 336.55 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -34650,7 +34430,7 @@
 		(dnp no)
 		(uuid "3109f41c-4d95-49c7-86db-4ebf13266cfa")
 		(property "Reference" "R14"
-			(at 434.34 339.217 90)
+			(at 434.34 338.582 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -34658,7 +34438,7 @@
 			)
 		)
 		(property "Value" "10K"
-			(at 434.34 336.931 90)
+			(at 434.34 336.296 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -34666,7 +34446,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 434.34 335.407 90)
+			(at 434.34 334.772 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -34675,7 +34455,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/26547-0603WAF1002T5E/C25804"
-			(at 434.34 337.185 0)
+			(at 434.34 336.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -34684,7 +34464,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 434.34 337.185 0)
+			(at 434.34 336.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -34693,7 +34473,7 @@
 			)
 		)
 		(property "LCSC" "C25804"
-			(at 434.34 337.185 90)
+			(at 434.34 336.55 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -34708,7 +34488,7 @@
 			(uuid "ba88b490-2785-4141-8c06-ae8f277d5e9f")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "R14")
 					(unit 1)
@@ -34786,7 +34566,7 @@
 			(uuid "7b72a354-e4a3-43fb-b43b-b4022cdcaf50")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C27")
 					(unit 1)
@@ -34853,7 +34633,7 @@
 			(uuid "eff77cf8-d4c6-45a5-a9c9-2bad836d5c3b")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR026")
 					(unit 1)
@@ -34919,7 +34699,7 @@
 			(uuid "377178d1-9023-4598-af2c-d713b2d19ddc")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR025")
 					(unit 1)
@@ -34929,7 +34709,7 @@
 	)
 	(symbol
 		(lib_id "Side-button:K2-1806SQ-A2DW-04")
-		(at 448.31 342.265 0)
+		(at 448.31 341.63 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -34938,7 +34718,7 @@
 		(fields_autoplaced yes)
 		(uuid "38f844d9-7e09-4ecd-8b00-e5cd946cc536")
 		(property "Reference" "SW4"
-			(at 448.31 331.6475 0)
+			(at 448.31 331.0125 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -34946,7 +34726,7 @@
 			)
 		)
 		(property "Value" "K2-1806SQ-A2DW-04"
-			(at 448.31 334.0718 0)
+			(at 448.31 333.4368 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -34954,7 +34734,7 @@
 			)
 		)
 		(property "Footprint" "footprints:C5143621_KEY-SMD_TS24ZJ"
-			(at 448.31 354.965 0)
+			(at 448.31 354.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -34963,7 +34743,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 448.31 342.265 0)
+			(at 448.31 341.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -34972,7 +34752,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 448.31 342.265 0)
+			(at 448.31 341.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -34981,7 +34761,7 @@
 			)
 		)
 		(property "LCSC Part" "C5143621"
-			(at 448.31 357.505 0)
+			(at 448.31 356.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35005,7 +34785,7 @@
 			(uuid "f0738c80-6501-46b8-bc47-cbc3ce440c49")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "SW4")
 					(unit 1)
@@ -35199,7 +34979,7 @@
 			(uuid "78c92efb-080b-4bc2-bdc6-6232886da9a8")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "U8")
 					(unit 1)
@@ -35209,7 +34989,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 66.04 118.11 0)
+		(at 68.58 118.11 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -35218,7 +34998,7 @@
 		(fields_autoplaced yes)
 		(uuid "39c0c3d4-0c6b-467d-839a-5a0c11ce989a")
 		(property "Reference" "#PWR22"
-			(at 66.04 121.92 0)
+			(at 68.58 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35227,7 +35007,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 66.04 113.03 0)
+			(at 68.58 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35235,7 +35015,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 66.04 118.11 0)
+			(at 68.58 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35244,7 +35024,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.04 118.11 0)
+			(at 68.58 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35253,7 +35033,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 66.04 118.11 0)
+			(at 68.58 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35265,7 +35045,7 @@
 			(uuid "0ac52748-0fad-490d-8fdb-c048987d6f25")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR22")
 					(unit 1)
@@ -35276,7 +35056,7 @@
 	(symbol
 		(lib_name "GND_39")
 		(lib_id "power:GND")
-		(at 101.6 100.33 0)
+		(at 101.6 97.79 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -35284,7 +35064,7 @@
 		(dnp no)
 		(uuid "3acbc310-c86b-4eba-a2af-d2e7306eb72f")
 		(property "Reference" "#PWR06"
-			(at 101.6 106.68 0)
+			(at 101.6 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35293,7 +35073,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 101.727 104.7242 0)
+			(at 101.727 102.1842 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35301,7 +35081,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 101.6 100.33 0)
+			(at 101.6 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35310,7 +35090,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 100.33 0)
+			(at 101.6 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35319,7 +35099,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 101.6 100.33 0)
+			(at 101.6 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35331,7 +35111,7 @@
 			(uuid "c70184f4-62a6-4d14-9bfd-40ca50802b5d")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR06")
 					(unit 1)
@@ -35484,7 +35264,7 @@
 			(uuid "764b5060-b158-45d6-b0d4-97bf8e03a56e")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C7")
 					(unit 1)
@@ -35561,7 +35341,7 @@
 	(symbol
 		(lib_name "GND_38")
 		(lib_id "power:GND")
-		(at 69.215 125.73 0)
+		(at 68.58 125.73 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -35569,7 +35349,7 @@
 		(dnp no)
 		(uuid "43255a67-b608-4fcc-a483-17e65ad0acc2")
 		(property "Reference" "#PWR09"
-			(at 69.215 132.08 0)
+			(at 68.58 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35578,7 +35358,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 69.342 130.1242 0)
+			(at 68.707 130.1242 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35586,7 +35366,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 69.215 125.73 0)
+			(at 68.58 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35595,7 +35375,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.215 125.73 0)
+			(at 68.58 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35604,7 +35384,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 69.215 125.73 0)
+			(at 68.58 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35616,7 +35396,7 @@
 			(uuid "9f9d5f52-a653-4611-b8ad-2442ef15beb7")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR09")
 					(unit 1)
@@ -35682,7 +35462,7 @@
 			(uuid "ce51a6e1-0076-4806-bba4-f8ad9b5d03b9")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR74")
 					(unit 1)
@@ -35858,7 +35638,7 @@
 			(uuid "712fbc2a-4d94-4d62-a97d-cfb559c0c6da")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "J4")
 					(unit 1)
@@ -35924,7 +35704,7 @@
 			(uuid "30e1f7ef-257d-4f7f-810a-d6961c4bc9a7")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR64")
 					(unit 1)
@@ -35990,7 +35770,7 @@
 			(uuid "d521229f-f30a-4de5-b82a-6d09ade4efab")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR021")
 					(unit 1)
@@ -36064,7 +35844,7 @@
 			(uuid "23d6c540-a5c9-40b7-95ed-b0290d533c6a")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR109")
 					(unit 1)
@@ -36074,7 +35854,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 101.6 74.93 0)
+		(at 101.6 77.47 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -36083,7 +35863,7 @@
 		(fields_autoplaced yes)
 		(uuid "48debb03-f9be-4044-89b6-402a7d518be2")
 		(property "Reference" "#PWR27"
-			(at 101.6 78.74 0)
+			(at 101.6 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36092,7 +35872,7 @@
 			)
 		)
 		(property "Value" "VUSB"
-			(at 101.6 69.85 0)
+			(at 101.6 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36100,7 +35880,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 101.6 74.93 0)
+			(at 101.6 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36109,7 +35889,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 74.93 0)
+			(at 101.6 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36118,7 +35898,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 101.6 74.93 0)
+			(at 101.6 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36130,7 +35910,7 @@
 			(uuid "1f14ecdc-96f2-4a89-9da6-6eed19c2b6d4")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR27")
 					(unit 1)
@@ -36196,7 +35976,7 @@
 			(uuid "636e6831-9a80-45dc-836d-e5bb3011b267")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR82")
 					(unit 1)
@@ -36270,7 +36050,7 @@
 			(uuid "efbb35e4-2da3-4971-bfa0-06960a722447")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR104")
 					(unit 1)
@@ -36336,7 +36116,7 @@
 			(uuid "267cff91-707e-4b9a-a47c-f09c32c9ddc4")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR017")
 					(unit 1)
@@ -36402,7 +36182,7 @@
 			(uuid "6defd423-3424-468b-a9a3-65f00f7f4b7a")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR03")
 					(unit 1)
@@ -36468,7 +36248,7 @@
 			(uuid "899438ae-a2ce-4d88-a8b1-1bbfd71858c2")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR69")
 					(unit 1)
@@ -36479,7 +36259,7 @@
 	(symbol
 		(lib_name "GND_34")
 		(lib_id "power:GND")
-		(at 109.22 62.23 0)
+		(at 109.22 59.69 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -36487,7 +36267,7 @@
 		(dnp no)
 		(uuid "525740c1-59cc-48e2-9682-3cec2e1e6ec4")
 		(property "Reference" "#PWR07"
-			(at 109.22 68.58 0)
+			(at 109.22 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36496,7 +36276,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 109.347 66.6242 0)
+			(at 109.347 64.0842 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36504,7 +36284,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 109.22 62.23 0)
+			(at 109.22 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36513,7 +36293,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 62.23 0)
+			(at 109.22 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36522,7 +36302,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 109.22 62.23 0)
+			(at 109.22 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36534,7 +36314,7 @@
 			(uuid "b419d65b-f15f-448d-a99e-5415fa6a06b6")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR07")
 					(unit 1)
@@ -36612,7 +36392,7 @@
 			(uuid "532bc816-75f0-46bb-8bf4-94e8e03b9edb")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "R16")
 					(unit 1)
@@ -36622,7 +36402,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 433.07 305.435 270)
+		(at 433.07 306.07 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -36630,7 +36410,7 @@
 		(dnp no)
 		(uuid "54001c2c-2005-4ba8-a597-004088d0a706")
 		(property "Reference" "R12"
-			(at 431.8 307.975 90)
+			(at 431.8 308.61 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36639,7 +36419,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 431.8 302.895 90)
+			(at 431.8 303.53 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36648,7 +36428,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 433.07 303.657 90)
+			(at 433.07 304.292 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36657,7 +36437,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 433.07 305.435 0)
+			(at 433.07 306.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36666,7 +36446,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 433.07 305.435 0)
+			(at 433.07 306.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36675,7 +36455,7 @@
 			)
 		)
 		(property "LCSC" "C21190"
-			(at 433.07 305.435 0)
+			(at 433.07 306.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36690,7 +36470,7 @@
 			(uuid "979ec718-a236-48e6-9a73-67a278cec948")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "R12")
 					(unit 1)
@@ -36701,7 +36481,7 @@
 	(symbol
 		(lib_name "GND_33")
 		(lib_id "power:GND")
-		(at 461.01 313.69 0)
+		(at 462.28 313.69 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -36709,7 +36489,7 @@
 		(dnp no)
 		(uuid "55bfc4dd-42f6-4d5f-87ce-1c6a4a35d1d9")
 		(property "Reference" "#PWR015"
-			(at 461.01 320.04 0)
+			(at 462.28 320.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36718,7 +36498,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 461.01 317.5 0)
+			(at 462.28 317.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36726,7 +36506,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 461.01 313.69 0)
+			(at 462.28 313.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36735,7 +36515,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 461.01 313.69 0)
+			(at 462.28 313.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36744,7 +36524,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 461.01 313.69 0)
+			(at 462.28 313.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36756,7 +36536,7 @@
 			(uuid "1f858479-3cd0-4e60-993e-625b358d6279")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR015")
 					(unit 1)
@@ -36822,7 +36602,7 @@
 			(uuid "ed3ac9eb-19a2-4db2-bea5-39a51ae6c915")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR89")
 					(unit 1)
@@ -36888,76 +36668,9 @@
 			(uuid "566d7aad-cd24-4725-bb45-35a9b80cc877")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR05")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "PWR_FLAG_4")
-		(lib_id "power:PWR_FLAG")
-		(at 185.42 287.02 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "5eca4696-4c2d-4808-9517-4fe5d893c52e")
-		(property "Reference" "#U1"
-			(at 185.42 285.115 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 180.34 283.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 185.42 287.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 185.42 287.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 185.42 287.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b172e749-8416-4a5b-a0c7-f8e0c425327c")
-		)
-		(instances
-			(project "epdiy-v7-raw"
-				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
-					(reference "#U1")
 					(unit 1)
 				)
 			)
@@ -37087,7 +36800,7 @@
 			(uuid "a1c051b2-dd77-42ac-9afe-c8a44d8356e1")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR62")
 					(unit 1)
@@ -37097,7 +36810,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 461.01 293.37 0)
+		(at 462.28 298.45 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -37106,7 +36819,7 @@
 		(fields_autoplaced yes)
 		(uuid "60bc9df7-92ee-4e2c-8923-0f6f099d2a3a")
 		(property "Reference" "#PWR59"
-			(at 461.01 297.18 0)
+			(at 462.28 302.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37115,7 +36828,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 461.01 288.29 0)
+			(at 462.28 293.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37123,7 +36836,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 461.01 293.37 0)
+			(at 462.28 298.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37132,7 +36845,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 461.01 293.37 0)
+			(at 462.28 298.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37141,7 +36854,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 461.01 293.37 0)
+			(at 462.28 298.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37153,7 +36866,7 @@
 			(uuid "4c04cd3f-824b-4225-b031-1099b10b754f")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR59")
 					(unit 1)
@@ -37220,7 +36933,7 @@
 			(uuid "dfb1d836-e986-42ff-ac34-c961995cbdc8")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#FLG4")
 					(unit 1)
@@ -37298,7 +37011,7 @@
 			(uuid "2ef8c198-a5c6-4105-b6ba-fbe2b002213f")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C8")
 					(unit 1)
@@ -37367,7 +37080,7 @@
 			(uuid "73536c3d-a1ea-486c-aefb-333319f344b2")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR016")
 					(unit 1)
@@ -37540,7 +37253,7 @@
 			(uuid "c075bf0a-3c25-4306-bf43-8dd8ca1566ef")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "RN1")
 					(unit 1)
@@ -37550,7 +37263,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 461.01 309.245 180)
+		(at 462.28 309.88 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -37558,7 +37271,7 @@
 		(dnp no)
 		(uuid "643cf8ec-cfa2-41d3-8886-1118bc1b7a4a")
 		(property "Reference" "C15"
-			(at 454.66 309.245 0)
+			(at 455.93 309.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37567,7 +37280,7 @@
 			)
 		)
 		(property "Value" "22pF"
-			(at 464.185 311.15 90)
+			(at 465.455 311.785 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37576,7 +37289,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 460.0448 305.435 0)
+			(at 461.3148 306.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37585,7 +37298,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com"
-			(at 461.01 309.245 0)
+			(at 462.28 309.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37594,7 +37307,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 461.01 309.245 0)
+			(at 462.28 309.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37603,7 +37316,7 @@
 			)
 		)
 		(property "LCSC" "C5119318"
-			(at 461.01 309.245 0)
+			(at 462.28 309.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37618,7 +37331,7 @@
 			(uuid "20eff54e-bad6-4c51-8790-9a35efce6cc4")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C15")
 					(unit 1)
@@ -37685,7 +37398,7 @@
 			(uuid "4adabe10-1f1b-44e8-859f-8de70fdc1810")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR038")
 					(unit 1)
@@ -37751,7 +37464,7 @@
 			(uuid "cc532053-ddef-4d4f-9fcb-2ea5617b71a5")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "TP6")
 					(unit 1)
@@ -37872,7 +37585,7 @@
 			(uuid "a5408503-ba65-408c-81a1-f0f2d564e09c")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "J1")
 					(unit 1)
@@ -37938,7 +37651,7 @@
 			(uuid "a957cf41-7ce3-4654-8c80-c10cfaeb6701")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR55")
 					(unit 1)
@@ -38017,7 +37730,7 @@
 			(uuid "b3c2985c-f0d7-4bec-8612-194953bb9d95")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C24")
 					(unit 1)
@@ -38108,7 +37821,7 @@
 			(uuid "41d7091c-9fd7-445e-811a-5bade0a5d409")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "U4")
 					(unit 1)
@@ -38119,7 +37832,7 @@
 	(symbol
 		(lib_name "GND_29")
 		(lib_id "power:GND")
-		(at 430.53 338.455 0)
+		(at 430.53 339.09 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -38127,7 +37840,7 @@
 		(dnp no)
 		(uuid "71555744-c5c0-48ff-bbdf-fc8c676bcc75")
 		(property "Reference" "#PWR045"
-			(at 430.53 344.805 0)
+			(at 430.53 345.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38136,7 +37849,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 430.53 342.265 0)
+			(at 430.53 342.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38144,7 +37857,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 430.53 338.455 0)
+			(at 430.53 339.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38153,7 +37866,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 430.53 338.455 0)
+			(at 430.53 339.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38162,7 +37875,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 430.53 338.455 0)
+			(at 430.53 339.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38174,7 +37887,7 @@
 			(uuid "881fa154-5a39-4133-9964-c5000f085384")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR045")
 					(unit 1)
@@ -38318,7 +38031,7 @@
 			(uuid "084c964f-5221-42da-b9ad-56b11c00a6d1")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C6")
 					(unit 1)
@@ -38396,7 +38109,7 @@
 			(uuid "a6d9a424-5c1f-40d8-a264-ad653197d764")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "R7")
 					(unit 1)
@@ -38462,7 +38175,7 @@
 			(uuid "989a0e92-f55c-4d9b-9b6f-dee8041253aa")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR118")
 					(unit 1)
@@ -38570,7 +38283,7 @@
 			(uuid "6a7312e7-3739-428e-a566-556d2b3cae39")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "Y1")
 					(unit 1)
@@ -38648,7 +38361,7 @@
 			(uuid "96c90eb6-80dd-44fa-a6e1-2049e0e8e3f5")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C5")
 					(unit 1)
@@ -38714,7 +38427,7 @@
 			(uuid "b3b3a8f6-a86c-4505-9360-8073dcf1df4f")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR80")
 					(unit 1)
@@ -38793,7 +38506,7 @@
 			(uuid "8bb45f5d-da8a-4723-af6b-1ed8b21697ca")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C1")
 					(unit 1)
@@ -38804,7 +38517,7 @@
 	(symbol
 		(lib_name "GND_28")
 		(lib_id "power:GND")
-		(at 430.53 367.665 0)
+		(at 430.53 369.57 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -38812,7 +38525,7 @@
 		(dnp no)
 		(uuid "7d6dd6c0-ae72-4afb-a35e-6d9be67ace8f")
 		(property "Reference" "#PWR046"
-			(at 430.53 374.015 0)
+			(at 430.53 375.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38821,7 +38534,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 430.53 371.475 0)
+			(at 430.53 373.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38829,7 +38542,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 430.53 367.665 0)
+			(at 430.53 369.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38838,7 +38551,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 430.53 367.665 0)
+			(at 430.53 369.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38847,7 +38560,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 430.53 367.665 0)
+			(at 430.53 369.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38859,7 +38572,7 @@
 			(uuid "6cb5a231-a19f-49ae-9672-987a33203c47")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR046")
 					(unit 1)
@@ -38926,7 +38639,7 @@
 			(uuid "3b334ab4-9e51-461f-95b2-305f0c500171")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "JP2")
 					(unit 1)
@@ -38992,7 +38705,7 @@
 			(uuid "81b5cc8d-5cc6-4ccf-9d7e-de2b5c33a61b")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR110")
 					(unit 1)
@@ -39058,7 +38771,7 @@
 			(uuid "8b12cbaa-5088-4bd6-b96d-1d043bb87f4e")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR78")
 					(unit 1)
@@ -39124,7 +38837,7 @@
 			(uuid "a43f9f6d-6600-4abf-9394-a7c1b5b2f640")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR61")
 					(unit 1)
@@ -39190,7 +38903,7 @@
 			(uuid "38202866-b997-4578-af12-d36bfdccd42f")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR018")
 					(unit 1)
@@ -39256,7 +38969,7 @@
 			(uuid "61cd80ab-3136-458e-a079-719e52694ad5")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR75")
 					(unit 1)
@@ -39388,7 +39101,7 @@
 			(uuid "a3dcc842-e19c-4758-9e56-379ff23b8133")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR92")
 					(unit 1)
@@ -39466,7 +39179,7 @@
 			(uuid "f05f1cd2-5ca7-4be5-9445-0429602871f7")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C32")
 					(unit 1)
@@ -39532,7 +39245,7 @@
 			(uuid "54fceb42-0797-4d3f-90d9-ee9ffcef9ba0")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR33")
 					(unit 1)
@@ -39608,7 +39321,7 @@
 			(uuid "3291cdf0-55f6-4411-8c64-7944803858ac")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "D7")
 					(unit 1)
@@ -39682,7 +39395,7 @@
 			)
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "H2")
 					(unit 1)
@@ -39692,7 +39405,7 @@
 	)
 	(symbol
 		(lib_id "power:+BATT")
-		(at 236.22 127 0)
+		(at 236.22 133.35 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -39701,7 +39414,7 @@
 		(fields_autoplaced yes)
 		(uuid "90887630-69fa-4067-b86d-063671a3b822")
 		(property "Reference" "#PWR68"
-			(at 236.22 130.81 0)
+			(at 236.22 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39710,7 +39423,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 236.22 121.92 0)
+			(at 236.22 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39718,7 +39431,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 236.22 127 0)
+			(at 236.22 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39727,7 +39440,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 236.22 127 0)
+			(at 236.22 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39736,7 +39449,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 236.22 127 0)
+			(at 236.22 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39748,7 +39461,7 @@
 			(uuid "5365a223-fcb7-4783-9dd1-282e69f07506")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR68")
 					(unit 1)
@@ -39822,7 +39535,7 @@
 			(uuid "3ebb470f-18ed-4eea-b56b-289a7caa6a50")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR96")
 					(unit 1)
@@ -39962,7 +39675,7 @@
 			(uuid "e90bdd48-f397-46d3-950b-7984909d1070")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR037")
 					(unit 1)
@@ -40028,7 +39741,7 @@
 			(uuid "82cc17c9-2ac0-4bdd-a249-5f6f2c29161c")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR117")
 					(unit 1)
@@ -40106,9 +39819,76 @@
 			(uuid "bb1abcf1-c920-4644-a0ce-97d03777c06d")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "PWR_FLAG_3")
+		(lib_id "power:PWR_FLAG")
+		(at 99.06 283.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "97daae5d-91c7-4bc5-8697-40b5bca80f50")
+		(property "Reference" "#FLG3"
+			(at 99.06 281.305 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 99.06 278.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 99.06 283.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 99.06 283.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 99.06 283.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2a1db871-ec07-4ae4-b820-5b245d43eb80")
+		)
+		(instances
+			(project "epdiy-v7-pcba"
+				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
+					(reference "#FLG3")
 					(unit 1)
 				)
 			)
@@ -40172,7 +39952,7 @@
 			(uuid "a8e297df-aced-4a14-8d52-e4b255fc0985")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#FLG01")
 					(unit 1)
@@ -40238,7 +40018,7 @@
 			(uuid "f1d8ace9-ffe3-4601-907a-383e171ae901")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR70")
 					(unit 1)
@@ -40249,7 +40029,7 @@
 	(symbol
 		(lib_name "GND_25")
 		(lib_id "power:GND")
-		(at 73.025 125.73 0)
+		(at 73.66 123.19 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -40257,7 +40037,7 @@
 		(dnp no)
 		(uuid "9950e29f-bf91-4c36-8c71-654fd6311a14")
 		(property "Reference" "#PWR012"
-			(at 73.025 132.08 0)
+			(at 73.66 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40266,7 +40046,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 73.152 130.1242 0)
+			(at 73.787 127.5842 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40274,7 +40054,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 73.025 125.73 0)
+			(at 73.66 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40283,7 +40063,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 73.025 125.73 0)
+			(at 73.66 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40292,7 +40072,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 73.025 125.73 0)
+			(at 73.66 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40304,7 +40084,7 @@
 			(uuid "c5718533-83a6-4179-865f-84af28d0858e")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR012")
 					(unit 1)
@@ -40370,7 +40150,7 @@
 			(uuid "dff1b30c-d2a5-415a-8679-c26749812c7f")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR042")
 					(unit 1)
@@ -40448,7 +40228,7 @@
 			(uuid "1a752859-e15e-46ef-8f0a-1988d66ec94f")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "R31")
 					(unit 1)
@@ -40526,7 +40306,7 @@
 			(uuid "58902d53-a72f-4d08-a1a7-3c146cc89257")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "J2")
 					(unit 1)
@@ -40536,7 +40316,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 171.45 203.2 0)
+		(at 173.99 203.2 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -40545,7 +40325,7 @@
 		(fields_autoplaced yes)
 		(uuid "a1707df7-1cdb-4430-9676-44b3f0b832f3")
 		(property "Reference" "#PWR29"
-			(at 171.45 207.01 0)
+			(at 173.99 207.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40554,7 +40334,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 171.45 198.12 0)
+			(at 173.99 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40562,7 +40342,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 171.45 203.2 0)
+			(at 173.99 203.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40571,7 +40351,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 171.45 203.2 0)
+			(at 173.99 203.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40580,7 +40360,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 171.45 203.2 0)
+			(at 173.99 203.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40592,7 +40372,7 @@
 			(uuid "44c7f5e8-e074-42f4-ac5e-16c5e4ee7cbf")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR29")
 					(unit 1)
@@ -40658,7 +40438,7 @@
 			(uuid "4e12e9fd-12b5-4529-bd18-55036b6b39be")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR49")
 					(unit 1)
@@ -40724,7 +40504,7 @@
 			(uuid "933b9beb-f3a2-4747-8754-d45e1478b3e6")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR32")
 					(unit 1)
@@ -40790,7 +40570,7 @@
 			(uuid "530a8c50-a9cc-41d2-a5cd-eb115e9f6ac0")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR036")
 					(unit 1)
@@ -40864,7 +40644,7 @@
 			(uuid "6b7572ec-c90b-43ea-8b0b-158d337f45b1")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR108")
 					(unit 1)
@@ -40930,7 +40710,7 @@
 			(uuid "db828f3f-f2b9-495b-b069-b2fc8293f2aa")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR51")
 					(unit 1)
@@ -40996,9 +40776,76 @@
 			(uuid "9fe9d581-2c63-49ac-8ab4-be055c6699cf")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR88")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "PWR_FLAG_4")
+		(lib_id "power:PWR_FLAG")
+		(at 67.31 97.79 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b236dc04-52a3-42d6-9bbe-3635e81b3590")
+		(property "Reference" "#U1"
+			(at 67.31 95.885 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 62.23 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 67.31 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 67.31 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 67.31 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4973975c-21ad-4899-89d1-764196ad356e")
+		)
+		(instances
+			(project "epdiy-v7-pcba"
+				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
+					(reference "#U1")
 					(unit 1)
 				)
 			)
@@ -41062,7 +40909,7 @@
 			(uuid "0c25f5c4-950b-4f85-84c3-b757cd3fdf5c")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR047")
 					(unit 1)
@@ -41128,7 +40975,7 @@
 			(uuid "213db031-39fe-4c9d-ad3d-ab54c22b7906")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR53")
 					(unit 1)
@@ -41194,7 +41041,7 @@
 			(uuid "aecec23a-cff9-4617-b3df-98482a044615")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR56")
 					(unit 1)
@@ -41204,7 +41051,7 @@
 	)
 	(symbol
 		(lib_id "BUTTON:TC-0522C-1.7-160G")
-		(at 157.48 66.04 270)
+		(at 157.48 64.77 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -41212,7 +41059,7 @@
 		(dnp no)
 		(uuid "ba5ae780-c5d5-4a6d-8040-d1044b076ca5")
 		(property "Reference" "SW1"
-			(at 157.48 62.23 90)
+			(at 157.48 60.96 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41220,7 +41067,7 @@
 			)
 		)
 		(property "Value" "TC-0522C-1.7-160G"
-			(at 161.6131 66.04 0)
+			(at 161.6131 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41229,7 +41076,7 @@
 			)
 		)
 		(property "Footprint" "footprints:C2845289_SW-SMD_4P-L5.2-W5.2-P3.70-LS6.4"
-			(at 147.32 66.04 0)
+			(at 147.32 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41238,7 +41085,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 157.48 66.04 0)
+			(at 157.48 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41247,7 +41094,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 157.48 66.04 0)
+			(at 157.48 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41256,7 +41103,7 @@
 			)
 		)
 		(property "LCSC Part" "C2845289"
-			(at 144.78 66.04 0)
+			(at 144.78 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41277,7 +41124,7 @@
 			(uuid "f720b45f-7602-48c8-b630-12d2031c6b01")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "SW1")
 					(unit 1)
@@ -41343,7 +41190,7 @@
 			(uuid "ffaa82e0-8b5e-4a1b-a784-3bd8b92d327a")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR81")
 					(unit 1)
@@ -41354,7 +41201,7 @@
 	(symbol
 		(lib_name "GND_21")
 		(lib_id "power:GND")
-		(at 116.84 62.23 0)
+		(at 116.84 59.69 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -41362,7 +41209,7 @@
 		(dnp no)
 		(uuid "bce7e54a-d098-43df-a002-ad9914009b67")
 		(property "Reference" "#PWR08"
-			(at 116.84 68.58 0)
+			(at 116.84 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41371,7 +41218,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 116.967 66.6242 0)
+			(at 116.967 64.0842 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41379,7 +41226,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 116.84 62.23 0)
+			(at 116.84 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41388,7 +41235,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 116.84 62.23 0)
+			(at 116.84 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41397,7 +41244,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 116.84 62.23 0)
+			(at 116.84 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41409,7 +41256,7 @@
 			(uuid "3fe0a833-28e2-4753-bb06-04fc2c56fce2")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR08")
 					(unit 1)
@@ -41475,7 +41322,7 @@
 			(uuid "454200d0-8d9f-4ed0-af7e-3a3b18fb7547")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR119")
 					(unit 1)
@@ -41541,7 +41388,7 @@
 			(uuid "54460c07-3004-46b7-b645-41494627da3b")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR039")
 					(unit 1)
@@ -41608,7 +41455,7 @@
 			(uuid "17a44e0f-02b0-41be-a29c-4cb550286c1c")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#FLG5")
 					(unit 1)
@@ -41674,7 +41521,7 @@
 			(uuid "ae041acf-c92c-4096-850f-490e934b426a")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR71")
 					(unit 1)
@@ -41684,7 +41531,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 461.01 297.18 180)
+		(at 462.28 302.26 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -41692,7 +41539,7 @@
 		(dnp no)
 		(uuid "c3c8f730-3331-48b0-9c75-7da6add2d568")
 		(property "Reference" "R5"
-			(at 458.47 295.91 90)
+			(at 459.74 300.99 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41701,7 +41548,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 463.55 295.91 90)
+			(at 464.82 300.99 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41710,7 +41557,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 462.788 297.18 90)
+			(at 464.058 302.26 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41719,7 +41566,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 461.01 297.18 0)
+			(at 462.28 302.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41728,7 +41575,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 461.01 297.18 0)
+			(at 462.28 302.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41737,7 +41584,7 @@
 			)
 		)
 		(property "LCSC" "C4322213"
-			(at 461.01 297.18 0)
+			(at 462.28 302.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41752,7 +41599,7 @@
 			(uuid "88a40e60-5460-4935-ae22-7f5ce5af83a3")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "R5")
 					(unit 1)
@@ -41763,7 +41610,7 @@
 	(symbol
 		(lib_name "GND_19")
 		(lib_id "power:GND")
-		(at 165.1 68.58 0)
+		(at 162.56 69.85 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -41772,7 +41619,7 @@
 		(fields_autoplaced yes)
 		(uuid "c61e5a72-067c-4cfb-af8c-46937fcbf983")
 		(property "Reference" "#PWR010"
-			(at 165.1 74.93 0)
+			(at 162.56 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41781,7 +41628,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 165.1 72.7131 0)
+			(at 162.56 73.9831 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41789,7 +41636,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 165.1 68.58 0)
+			(at 162.56 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41798,7 +41645,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 165.1 68.58 0)
+			(at 162.56 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41807,7 +41654,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 165.1 68.58 0)
+			(at 162.56 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41819,7 +41666,7 @@
 			(uuid "5a8c8959-a4da-43c2-8e07-059649da57dc")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR010")
 					(unit 1)
@@ -41885,7 +41732,7 @@
 			(uuid "37d71ec1-aef6-443b-b792-1995b46940a8")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR85")
 					(unit 1)
@@ -41951,7 +41798,7 @@
 			(uuid "e0ee5f16-1fc0-4b13-9af2-e3c6a8d6dd53")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR65")
 					(unit 1)
@@ -42017,7 +41864,7 @@
 			(uuid "964587ac-c87d-4094-9468-da54d3452579")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR72")
 					(unit 1)
@@ -42091,7 +41938,7 @@
 			)
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "H3")
 					(unit 1)
@@ -42157,7 +42004,7 @@
 			(uuid "f9faa73c-8e38-498d-b020-9778f8f597e0")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR014")
 					(unit 1)
@@ -42236,7 +42083,7 @@
 			(uuid "f693077c-c2fa-46eb-9580-2502812fcb96")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C9")
 					(unit 1)
@@ -42303,7 +42150,7 @@
 			(uuid "1a529ec5-4787-4617-b737-bde4a4e51207")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#U2")
 					(unit 1)
@@ -42379,7 +42226,7 @@
 			(uuid "194d4ba3-1c37-4203-96b6-7d41f89e4c3a")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "R11")
 					(unit 1)
@@ -42463,7 +42310,7 @@
 			(uuid "87dba347-39ec-49cf-9f42-09facd78daca")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "J3")
 					(unit 1)
@@ -42474,7 +42321,7 @@
 	(symbol
 		(lib_name "GND_13")
 		(lib_id "power:GND")
-		(at 185.42 287.02 0)
+		(at 67.31 97.79 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -42482,7 +42329,7 @@
 		(dnp no)
 		(uuid "d2f423f2-590d-4b3a-9b1f-82b3c8e03567")
 		(property "Reference" "#PWR63"
-			(at 185.42 293.37 0)
+			(at 67.31 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42491,7 +42338,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 185.547 291.4142 0)
+			(at 67.437 102.1842 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42499,7 +42346,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 185.42 287.02 0)
+			(at 67.31 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42508,7 +42355,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 185.42 287.02 0)
+			(at 67.31 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42517,7 +42364,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 185.42 287.02 0)
+			(at 67.31 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42529,7 +42376,7 @@
 			(uuid "39accaad-1dca-4187-aeb3-b6d65ffb17ef")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR63")
 					(unit 1)
@@ -42607,7 +42454,7 @@
 			(uuid "27c3cabc-b5fa-4d11-9680-178fccabd04b")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "R13")
 					(unit 1)
@@ -42617,7 +42464,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 152.4 44.45 0)
+		(at 152.4 46.99 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -42626,7 +42473,7 @@
 		(fields_autoplaced yes)
 		(uuid "d477bf67-20a7-47f8-a225-d2b56850ecb3")
 		(property "Reference" "#PWR50"
-			(at 152.4 48.26 0)
+			(at 152.4 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42635,7 +42482,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 152.4 39.37 0)
+			(at 152.4 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42643,7 +42490,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 152.4 44.45 0)
+			(at 152.4 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42652,7 +42499,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 44.45 0)
+			(at 152.4 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42661,7 +42508,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 152.4 44.45 0)
+			(at 152.4 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42683,7 +42530,7 @@
 	)
 	(symbol
 		(lib_id "power:+BATT")
-		(at 191.77 133.35 0)
+		(at 184.15 133.35 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -42692,7 +42539,7 @@
 		(fields_autoplaced yes)
 		(uuid "d61cbac4-0831-4d45-b563-19f5126bc477")
 		(property "Reference" "#PWR67"
-			(at 191.77 137.16 0)
+			(at 184.15 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42701,7 +42548,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 191.77 128.27 0)
+			(at 184.15 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42709,7 +42556,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 191.77 133.35 0)
+			(at 184.15 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42718,7 +42565,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 191.77 133.35 0)
+			(at 184.15 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42727,7 +42574,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 191.77 133.35 0)
+			(at 184.15 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42739,7 +42586,7 @@
 			(uuid "1eca6dae-955a-4395-94fe-30024cbcd41d")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR67")
 					(unit 1)
@@ -42749,7 +42596,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 152.4 48.26 180)
+		(at 152.4 50.8 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -42757,7 +42604,7 @@
 		(dnp no)
 		(uuid "d6317c2c-8428-4d2e-a1a4-5ab5be4b2aea")
 		(property "Reference" "R1"
-			(at 149.86 46.99 90)
+			(at 149.86 49.53 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42766,7 +42613,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 154.94 46.99 90)
+			(at 154.94 49.53 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42775,7 +42622,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 154.178 48.26 90)
+			(at 154.178 50.8 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42784,7 +42631,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 152.4 48.26 0)
+			(at 152.4 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42793,7 +42640,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 152.4 48.26 0)
+			(at 152.4 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42802,7 +42649,7 @@
 			)
 		)
 		(property "LCSC" "C4322213"
-			(at 152.4 48.26 0)
+			(at 152.4 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42817,7 +42664,7 @@
 			(uuid "ac7e78fb-b0e9-47cc-9712-88941c54edd4")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "R1")
 					(unit 1)
@@ -42882,7 +42729,7 @@
 			(uuid "e0fa7eef-320e-4121-b69e-edb29a4b6303")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR87")
 					(unit 1)
@@ -42892,7 +42739,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 132.08 123.19 0)
+		(at 132.08 124.46 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -42901,7 +42748,7 @@
 		(fields_autoplaced yes)
 		(uuid "da116d4b-4591-46bd-9397-b8e2bd5c16aa")
 		(property "Reference" "#PWR48"
-			(at 132.08 127 0)
+			(at 132.08 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42910,7 +42757,7 @@
 			)
 		)
 		(property "Value" "VUSB"
-			(at 132.08 118.11 0)
+			(at 132.08 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42918,7 +42765,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 132.08 123.19 0)
+			(at 132.08 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42927,7 +42774,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 123.19 0)
+			(at 132.08 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42936,7 +42783,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 132.08 123.19 0)
+			(at 132.08 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42948,7 +42795,7 @@
 			(uuid "8474f34c-2ddc-4e97-a479-f3f9032043f7")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR48")
 					(unit 1)
@@ -42958,7 +42805,7 @@
 	)
 	(symbol
 		(lib_id "power:VDD")
-		(at 262.89 195.58 0)
+		(at 261.62 195.58 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -42967,7 +42814,7 @@
 		(fields_autoplaced yes)
 		(uuid "da1d4001-c714-417f-9a70-805dc3a8196f")
 		(property "Reference" "#PWR116"
-			(at 262.89 199.39 0)
+			(at 261.62 199.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42976,7 +42823,7 @@
 			)
 		)
 		(property "Value" "VDD"
-			(at 262.89 190.5 0)
+			(at 261.62 190.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42984,7 +42831,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 262.89 195.58 0)
+			(at 261.62 195.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42993,7 +42840,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 262.89 195.58 0)
+			(at 261.62 195.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43002,7 +42849,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VDD\""
-			(at 262.89 195.58 0)
+			(at 261.62 195.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43014,7 +42861,7 @@
 			(uuid "4076fd0a-039d-4514-a701-06f96a35ed23")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR116")
 					(unit 1)
@@ -43080,7 +42927,7 @@
 			(uuid "2b29837e-1292-4219-a165-600abd8970d0")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR031")
 					(unit 1)
@@ -43159,7 +43006,7 @@
 			(uuid "a0387ead-16d7-404d-ae85-eca67bd4e4c1")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C33")
 					(unit 1)
@@ -43225,7 +43072,7 @@
 			(uuid "3c3db946-1717-4500-806b-7f64e4bf6931")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR114")
 					(unit 1)
@@ -43291,7 +43138,7 @@
 			(uuid "97b8d7ff-28e2-4af7-807e-7c9878f7bb68")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR73")
 					(unit 1)
@@ -43357,7 +43204,7 @@
 			(uuid "48939993-1b3e-4779-af0e-67b0194b33fd")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR01")
 					(unit 1)
@@ -43431,7 +43278,7 @@
 			(uuid "81d1a7cf-b572-49ae-a585-3430e080d96b")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR107")
 					(unit 1)
@@ -43514,7 +43361,7 @@
 			(uuid "7ca61650-2ac7-417f-a612-604e8c95f31c")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "Q1")
 					(unit 1)
@@ -43580,7 +43427,7 @@
 			(uuid "30c7cdf5-658a-45d7-9bf4-5d52f8c56c52")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR84")
 					(unit 1)
@@ -43646,7 +43493,7 @@
 			(uuid "aa5fa6c0-423f-418f-ad08-027a6ba6163f")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR52")
 					(unit 1)
@@ -43724,7 +43571,7 @@
 			(uuid "8b410b30-fc60-431a-8602-0b64b16d393b")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C31")
 					(unit 1)
@@ -43925,7 +43772,7 @@
 			(uuid "484e536e-9f79-49a5-92b0-8b64d56f47e2")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "IC1")
 					(unit 1)
@@ -44067,7 +43914,7 @@
 			(uuid "81bed0f9-dd6b-48bf-b7e1-8a05062ed476")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "J6")
 					(unit 1)
@@ -44141,7 +43988,7 @@
 			(uuid "77330d2f-f257-4701-8618-178bef3d8129")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR95")
 					(unit 1)
@@ -44207,7 +44054,7 @@
 			(uuid "01fac944-d536-40c6-8500-8390a452dd8c")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR76")
 					(unit 1)
@@ -44273,7 +44120,7 @@
 			(uuid "1b0cee4c-19b8-4c6a-be19-761042c861d5")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR77")
 					(unit 1)
@@ -44283,7 +44130,7 @@
 	)
 	(symbol
 		(lib_id "Side-button:K2-1806SQ-A2DW-04")
-		(at 448.31 371.475 0)
+		(at 448.31 372.11 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -44292,7 +44139,7 @@
 		(fields_autoplaced yes)
 		(uuid "f0f57118-b83e-4adf-9966-a6d0b291d1c3")
 		(property "Reference" "SW5"
-			(at 448.31 360.8575 0)
+			(at 448.31 361.4925 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -44300,7 +44147,7 @@
 			)
 		)
 		(property "Value" "K2-1806SQ-A2DW-04"
-			(at 448.31 363.2818 0)
+			(at 448.31 363.9168 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -44308,7 +44155,7 @@
 			)
 		)
 		(property "Footprint" "footprints:C5143621_KEY-SMD_TS24ZJ"
-			(at 448.31 384.175 0)
+			(at 448.31 384.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -44317,7 +44164,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 448.31 371.475 0)
+			(at 448.31 372.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -44326,7 +44173,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 448.31 371.475 0)
+			(at 448.31 372.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -44335,7 +44182,7 @@
 			)
 		)
 		(property "LCSC Part" "C5143621"
-			(at 448.31 386.715 0)
+			(at 448.31 387.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -44359,7 +44206,7 @@
 			(uuid "25a6fe2a-1cc0-48c9-aa2d-017850bb92d5")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "SW5")
 					(unit 1)
@@ -44425,7 +44272,7 @@
 			(uuid "3b91eae1-a707-4221-b944-32adae204fa6")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR23")
 					(unit 1)
@@ -44491,7 +44338,7 @@
 			(uuid "b25dd501-9d29-4ff5-90cf-41de3d35bf0d")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR043")
 					(unit 1)
@@ -44501,7 +44348,7 @@
 	)
 	(symbol
 		(lib_id "power:-24V")
-		(at 257.81 246.38 0)
+		(at 252.73 243.84 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -44510,7 +44357,7 @@
 		(fields_autoplaced yes)
 		(uuid "f672413f-03cc-433a-9344-c642d3e53c77")
 		(property "Reference" "#PWR99"
-			(at 257.81 250.19 0)
+			(at 252.73 247.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -44519,7 +44366,7 @@
 			)
 		)
 		(property "Value" "-20V"
-			(at 257.81 241.3 0)
+			(at 252.73 238.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -44527,7 +44374,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 257.81 246.38 0)
+			(at 252.73 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -44536,7 +44383,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 257.81 246.38 0)
+			(at 252.73 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -44545,7 +44392,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"-20V\""
-			(at 257.81 246.38 0)
+			(at 252.73 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -44554,7 +44401,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 257.81 246.38 0)
+			(at 252.73 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -44565,7 +44412,7 @@
 			(uuid "798efd4d-e233-4659-84c2-22b266187c3e")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR99")
 					(unit 1)
@@ -44631,7 +44478,7 @@
 			(uuid "bb6fd7c0-390f-4358-9c6e-26b4111679ab")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR120")
 					(unit 1)
@@ -44697,7 +44544,7 @@
 			(uuid "85ed5ab3-071f-4341-a426-58f0841fca9d")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR91")
 					(unit 1)
@@ -44837,7 +44684,7 @@
 			(uuid "d5b2ef0c-8d0e-4538-bac3-3b3a68286f5f")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR60")
 					(unit 1)
@@ -44903,7 +44750,7 @@
 			(uuid "1b5fb083-640c-4bb5-adf0-a86b1c9dcc61")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR93")
 					(unit 1)
@@ -44969,7 +44816,7 @@
 			(uuid "1294a2d9-afdd-47ef-8421-e468ad55a8f9")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "#PWR111")
 					(unit 1)
@@ -45048,7 +44895,7 @@
 			(uuid "a8839cb5-b302-4b3e-a73f-da3c698b0058")
 		)
 		(instances
-			(project "epdiy-v7-raw"
+			(project "epdiy-v7-pcba"
 				(path "/d463a158-2b18-43e0-b0c5-d5462331aab1"
 					(reference "C40")
 					(unit 1)

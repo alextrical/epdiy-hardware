@@ -378,7 +378,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/00000000-0000-0000-0000-000062cc099d")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -1.685 0.96)
@@ -624,7 +624,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-000062c397fe")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.237258 0.5225)
@@ -848,7 +848,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-0000629d9905")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.237258 0.5225)
@@ -1072,7 +1072,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/00000000-0000-0000-0000-000062d0224c")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -1.685 0.96)
@@ -1318,7 +1318,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00005f441d03")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -1542,7 +1542,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-000066616a46")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -1766,7 +1766,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00006783cbac")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -1990,7 +1990,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00006e3a4f53")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.711252 -0.91)
@@ -2214,7 +2214,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00006e3f7a13")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -2438,7 +2438,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00006e49b350")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.711252 -0.91)
@@ -2662,7 +2662,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00006e449942")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -2886,7 +2886,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-00006283baac")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.237258 -0.5225)
@@ -3110,7 +3110,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-00006e25c832")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.237258 -0.5225)
@@ -3334,7 +3334,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-00006e2ae5d3")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.237258 0.5225)
@@ -3558,7 +3558,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-00006e25cee8")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.237258 -0.5225)
@@ -3782,7 +3782,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-00006e2ffb4b")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.237258 0.5225)
@@ -4006,7 +4006,7 @@
 		(property ki_fp_filters "*NTC* *Thermistor* PIN?ARRAY* bornier* *Terminal?Block* R_*")
 		(path "/00000000-0000-0000-0000-0000628374cd")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.237258 0.5225)
@@ -4230,7 +4230,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/7a16c38b-0451-4c3d-aabb-ac8ec4254a43")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -4453,7 +4453,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00005f441cfd")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.46 1.51)
@@ -4697,7 +4697,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/cf48351c-c471-4eb3-942f-075396f2e19b")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -4921,7 +4921,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-0000658b4682")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.237258 0.5225)
@@ -5145,7 +5145,7 @@
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/00000000-0000-0000-0000-000060856400")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -3 -2.1)
@@ -5449,7 +5449,7 @@
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/00000000-0000-0000-0000-000062d5dd06")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -3.45 -2.55)
@@ -5753,7 +5753,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-0000615cbfed")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.237258 0.5225)
@@ -5977,7 +5977,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-0000615cbff4")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.237258 0.5225)
@@ -6201,7 +6201,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-0000658b467b")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.237258 0.5225)
@@ -6425,7 +6425,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/8ac6bbaf-4706-44a8-9e9c-b542845a8fda")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -6649,7 +6649,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/edb5373a-ed80-48fd-b599-0cddc335f0df")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -6873,7 +6873,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00006470fa39")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -7097,7 +7097,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-0000612d2c61")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -7323,7 +7323,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/643cf8ec-cfa2-41d3-8886-1118bc1b7a4a")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.107836 0.36)
@@ -7544,7 +7544,7 @@
 		(property ki_fp_filters "RSL48_4P4X4P4")
 		(path "/00000000-0000-0000-0000-0000607396d1")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 3.375 2.274999)
@@ -19546,7 +19546,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/636c9018-4db9-4774-8ff6-6ddb75a1c81b")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -19770,7 +19770,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-000062c7ecb2")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -19994,7 +19994,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/755b5913-20cc-422d-b077-0c5eb9b90bb1")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -20218,7 +20218,7 @@
 		(property ki_fp_filters "D*SOD?123*")
 		(path "/00000000-0000-0000-0000-00006127486e")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.25 1)
@@ -20522,7 +20522,7 @@
 		(property ki_fp_filters "D*SOD?123*")
 		(path "/00000000-0000-0000-0000-000060f82354")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.25 -1)
@@ -20826,7 +20826,7 @@
 		(property ki_fp_filters "D*SOD?123*")
 		(path "/00000000-0000-0000-0000-000063b4db5c")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.36 1)
@@ -21132,7 +21132,7 @@
 		(property ki_fp_filters "D*SOD?123*")
 		(path "/00000000-0000-0000-0000-000063ad8e49")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.36 -1)
@@ -21438,7 +21438,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/33355d4d-8dfd-4081-97e5-70052a7fa934")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -21662,7 +21662,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/6fefba99-048d-4762-a6df-a2ab78a7ad6f")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -21886,7 +21886,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/7ce3c926-3142-4e01-91de-4356ec965e30")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -22110,7 +22110,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-0000643b89d3")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -22334,7 +22334,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/3eaea6a8-4f96-4819-acf3-2c42b88e2f34")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -22558,7 +22558,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00006144a4f6")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -22782,7 +22782,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/dd211c7d-635f-450b-85c6-b9a2553ac0e3")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -23006,7 +23006,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-0000663992d5")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -23230,7 +23230,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00006187ae25")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -23454,7 +23454,7 @@
 		(property ki_fp_filters "D*SOD?123*")
 		(path "/00000000-0000-0000-0000-0000608b1299")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.25 -1)
@@ -23758,7 +23758,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00005d72494a")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -23982,7 +23982,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00006e780f6f")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -24206,7 +24206,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-00006e780f69")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.237258 0.5225)
@@ -24430,7 +24430,7 @@
 		(property ki_fp_filters "D*SOD?123*")
 		(path "/00000000-0000-0000-0000-000062f8b189")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.25 1)
@@ -24734,7 +24734,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00006caa252b")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -24958,7 +24958,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-000061d9562e")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -25186,7 +25186,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/00000000-0000-0000-0000-00006194f7c6")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(fp_circle
 			(center 0 0)
@@ -25316,7 +25316,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/00000000-0000-0000-0000-0000618aacb2")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(fp_circle
 			(center 0 0)
@@ -25446,7 +25446,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/00000000-0000-0000-0000-00006199f9c4")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(fp_circle
 			(center 0 0)
@@ -25576,7 +25576,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/00000000-0000-0000-0000-0000619efbb8")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(fp_circle
 			(center 0 0)
@@ -25702,7 +25702,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-00005f4c55f1")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.237258 0.5225)
@@ -25926,7 +25926,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-00006b190c72")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.237258 0.5225)
@@ -26150,7 +26150,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-00006b190c79")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.237258 0.5225)
@@ -26378,7 +26378,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/00000000-0000-0000-0000-0000618a9b80")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(fp_circle
 			(center 0 0)
@@ -26503,7 +26503,7 @@
 		)
 		(path "/00000000-0000-0000-0000-000062b6ab6d")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.075 2.575)
@@ -26850,7 +26850,7 @@
 		(property ki_fp_filters "D*DO?41*")
 		(path "/00000000-0000-0000-0000-000065efcf6e")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.25 -1)
@@ -27154,7 +27154,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-000062fe7bab")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.237258 0.5225)
@@ -27378,7 +27378,7 @@
 		(property ki_fp_filters "SOT?666*")
 		(path "/70b91470-fb69-4e53-83ce-77b5d31189c5")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 0.8 -0.9)
@@ -27657,7 +27657,7 @@
 		)
 		(path "/027dc18e-d259-4993-bb24-3daf542fe2a3")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 5.66 -0.95)
@@ -28370,7 +28370,7 @@
 		)
 		(path "/78ff097a-24d4-4475-bd09-a2df6497bf1c")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd exclude_from_bom)
 		(fp_line
 			(start -1.5 1.2)
@@ -28670,7 +28670,7 @@
 		(property ki_fp_filters "SOT?23*")
 		(path "/ec65f9d6-6993-4a63-9ac6-c50d8a84e4f1")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 0 -1.56)
@@ -28923,7 +28923,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/677593c3-161b-4c68-80a5-0641656e19ea")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(fp_circle
 			(center 0 0)
@@ -29051,7 +29051,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00005ff94231")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -29273,7 +29273,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/d3d3eb59-3ca9-4e0a-9df9-8d519e68334e")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.237258 0.5225)
@@ -29493,7 +29493,7 @@
 		(property ki_fp_filters "CP_*")
 		(path "/1eaddf6c-079b-4c23-b63e-5221ebf98a83")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd exclude_from_pos_files exclude_from_bom)
 		(fp_line
 			(start 2.01 -1.65)
@@ -29657,7 +29657,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/258781eb-844c-4f5a-940a-55e0838155de")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -29883,7 +29883,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/53c39bc1-5abb-4522-bda4-1ac170c01a68")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.237258 0.5225)
@@ -30094,7 +30094,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/d1d01812-a716-411b-b514-9b35687d6279")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 1.33 1.27)
@@ -30463,7 +30463,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/76b928de-1d2d-4cf8-823c-5674792600ed")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.237258 0.5225)
@@ -30676,7 +30676,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/a0ab75be-9edf-44e2-a19d-a5bbb32f0cb4")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.33 -1.33)
@@ -31012,7 +31012,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/9e853271-5e4d-48dc-b050-5390364102a3")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.237258 0.5225)
@@ -31234,7 +31234,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/fff7a080-72ed-4e80-997a-f73ceee47097")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -31460,7 +31460,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/54001c2c-2005-4ba8-a597-004088d0a706")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.153641 0.38)
@@ -31684,7 +31684,7 @@
 		(property ki_fp_filters "TSOT-23-5_RIT TSOT-23-5_RIT-M TSOT-23-5_RIT-L")
 		(path "/0c544f19-3f5e-47db-be6b-c45f2e86102f")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 0 1.56)
@@ -32026,7 +32026,7 @@
 		)
 		(path "/edc09707-c7b0-441d-8970-fa29c7199cf8")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -1.58 1.58)
@@ -32581,7 +32581,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/cd4df5c7-e54a-4657-8f72-0b4042d43cac")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr through_hole)
 		(fp_poly
 			(pts
@@ -32850,7 +32850,7 @@
 		(property ki_fp_filters "DIP* SOIC* R*Array*Concave* R*Array*Convex*")
 		(path "/64292449-f805-4303-8bd9-cdade05cc545")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.177712 1.1811)
@@ -33377,7 +33377,7 @@
 		(property ki_fp_filters "Jumper* TestPoint*2Pads* TestPoint*Bridge*")
 		(path "/7f5d26c1-da43-48f5-89fa-20b58ba5100c")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(zone_connect 1)
 		(attr exclude_from_pos_files)
 		(fp_line
@@ -33558,7 +33558,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/0a3ca9eb-74d8-462c-aafa-4c426a1d15d5")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.107836 0.36)
@@ -33820,7 +33820,7 @@
 		)
 		(path "/010069db-a7d1-4e2c-871e-9fd6f648dd35")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -3.95 3.8)
@@ -34130,7 +34130,7 @@
 		)
 		(path "/f0f57118-b83e-4adf-9966-a6d0b291d1c3")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 0.96 -1.8)
@@ -34398,7 +34398,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00005d72605f")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -34622,7 +34622,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/97bab9f6-8d1a-46d7-bb26-c7deb0ac6049")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.237258 0.5225)
@@ -34832,7 +34832,7 @@
 		(property ki_fp_filters "SOT?23* Texas?R-PDSO-G5?DCK* Texas?R-PDSO-N5?DRL* Texas?X2SON*0.8x0.8mm*P0.48mm*")
 		(path "/63f50d5e-38e6-4151-9737-570c53c5473e")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 0 -1.56)
@@ -35127,7 +35127,7 @@
 		)
 		(path "/398a63d3-0bcd-49af-940e-cf6db0eb726a")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 9 9.75)
@@ -35830,7 +35830,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-00006653bffd")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.237258 0.5225)
@@ -36056,7 +36056,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/c3c8f730-3331-48b0-9c75-7da6add2d568")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.153641 0.38)
@@ -36276,7 +36276,7 @@
 		)
 		(path "/38f844d9-7e09-4ecd-8b00-e5cd946cc536")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 0.96 -1.8)
@@ -36541,7 +36541,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/d6317c2c-8428-4d2e-a1a4-5ab5be4b2aea")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.153641 0.38)
@@ -36761,7 +36761,7 @@
 		)
 		(path "/13b30138-0408-42c0-8b17-126f1f4f6175")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.03 1.57)
@@ -37026,7 +37026,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/d0d0f6ca-6e81-46c6-ab2c-2ef53a0a7927")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.237258 -0.5225)
@@ -37253,7 +37253,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-000066586d13")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.237258 0.5225)
@@ -37475,7 +37475,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/0842c782-4f23-4697-af04-fd925e7d387a")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr through_hole)
 		(fp_poly
 			(pts
@@ -37741,7 +37741,7 @@
 		(property ki_fp_filters "USB*C*Receptacle*")
 		(path "/6b4b9b75-5af4-4fa0-bf4b-57554c204524")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 4.7 -1.9)
@@ -38207,7 +38207,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/8e666190-fad2-4969-9e2e-5228a609d5a0")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr through_hole)
 		(fp_poly
 			(pts
@@ -38478,7 +38478,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/3109f41c-4d95-49c7-86db-4ebf13266cfa")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.237258 -0.5225)
@@ -38700,7 +38700,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/f84c6b71-e3b9-44b2-a1e4-9fbebcd73eb8")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr through_hole)
 		(fp_poly
 			(pts
@@ -38968,7 +38968,7 @@
 		(property ki_fp_filters "D*SOD?123*")
 		(path "/8e0bb650-9ec9-4da9-929f-002bf2adbf18")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.36 -1)
@@ -39312,7 +39312,7 @@
 		)
 		(path "/edcda832-0f51-4875-b163-342c4fc97a19")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 7.375 7.25)
@@ -39938,7 +39938,7 @@
 		)
 		(path "/28172987-774f-40f9-90b7-0501feb2c235")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -8.5 -0.83)
@@ -40513,7 +40513,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/28a9d04a-561d-48e5-9573-d2d282379f53")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.237258 -0.5225)
@@ -40733,7 +40733,7 @@
 		)
 		(path "/ba5ae780-c5d5-4a6d-8040-d1044b076ca5")
 		(sheetname "Root")
-		(sheetfile "epdiy-v7-raw.kicad_sch")
+		(sheetfile "epdiy-v7-pcba.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -1.3 2.6)
