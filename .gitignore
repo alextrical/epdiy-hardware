@@ -10,3 +10,4 @@ build/
 *-rescue.*
 ~*.lck
 
+.history/
