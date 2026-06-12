@@ -13,3 +13,6 @@
 [submodule "epdiy-v7/kicad-libraries"]
 	path = epdiy-v7/kicad-libraries
 	url = https://github.com/espressif/kicad-libraries.git
+[submodule "epdiy-v7-pcba/kicad-jlcpcb-libraries"]
+	path = epdiy-v7-pcba/kicad-jlcpcb-libraries
+	url = https://github.com/alextrical/kicad-jlcpcb-libraries
